@@ -24,8 +24,8 @@ my $log;
 
 # Variable globale indiquant si le serveur d'images distant est accessible
 my $USE_REMOTE_IMAGES = 0;
-my $IMAGE_BASE_URL    = 'http://radcap.ru';
-my $FALLBACK_ICON     = 'html/images/radio.png'; # Icône radio standard de LMS
+my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf/';
+my $FALLBACK_ICON     = 'html/EN/plugins/Caprice/Caprice_svg.png'; # Icône radio standard de LMS
 
 # Table de correspondance des IDs "style" de radios.json vers des noms de genres
 my %GENRE_MAP = (
@@ -41,6 +41,7 @@ my %GENRE_MAP = (
     '9'  => 'Rap / Hip-Hop',
     '10' => 'Reggae / Ska',
     '11' => 'Rock',
+    '12' => 'Russian music',
 );
 
 my $prefs = preferences('plugin.caprice');
@@ -243,7 +244,7 @@ sub _getImage {
     
     if ($USE_REMOTE_IMAGES && $channel->{'url'} && $channel->{'url'} =~ m{/([^/]+)$}) {
         my $slug = $1;
-        return "$IMAGE_BASE_URL/${slug}-c.jpg";
+        return "$IMAGE_BASE_URL/stylegraf/${slug}-c.jpg";
     }
 
     return $FALLBACK_ICON;

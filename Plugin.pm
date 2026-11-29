@@ -130,51 +130,55 @@ sub _feedHandler {
     $fetch->();
 }
 
-sub _updateRadiosJson {
-    my $force      = shift || 0;
-    my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/';
-    my $pluginPath = Slim::Utils::PluginManager->allPlugins->{'Caprice'}->{basedir};
-    my $filePath   = File::Spec->catfile($pluginPath, 'radios.json');
+sub _getJsonFilePath {
+    my $cacheDir = preferences('server')->get('cachedir');
+    return File::Spec->catfile($cacheDir, 'caprice_radios.json');
+}
 
-    if (!$force && -e $filePath && (-M $filePath < 7)) {
-        $log->debug("radios.json a moins d'une semaine, mise à jour ignorée.");
+sub _updateRadiosJson {
+    my ($force, $done_cb) = @_;
+    my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/';
+    my $filePath   = _getJsonFilePath();
+
+    # Si le fichier existe déjà, qu'on ne force pas, et qu'il a moins de 24h (-M < 1 jour), on ne fait rien
+    if (!$force && -e $filePath && (-M $filePath < 1)) {
+        $done_cb->(1) if $done_cb;
         return;
     }
-
-    $log->info("Vérification des mises à jour de radios.json depuis $remote_url");
 
     Slim::Networking::SimpleAsyncHTTP->new(
         sub {
             my $http    = shift;
             my $content = $http->content;
 
-            # 1. Vérifie que le contenu téléchargé est bien du JSON valide avec la clé 'radios'
             my $decoded;
             eval {
                 $decoded = from_json($content);
             };
 
             if ($@ || ref($decoded) ne 'HASH' || !$decoded->{'radios'} || scalar(@{$decoded->{'radios'}}) == 0) {
-                $log->error("Échec de la mise à jour de radios.json : contenu invalide ou vide.");
+                $log->error("Échec de la mise à jour de caprice_radios.json : JSON invalide.");
+                $done_cb->(0, "Format JSON invalide") if $done_cb;
                 return;
             }
 
-            # 2. Écrit le nouveau fichier sur le disque
             if (open(my $fh, '>:raw', $filePath)) {
                 print $fh $content;
                 close($fh);
-                $log->info("radios.json mis à jour avec succès (" . scalar(@{$decoded->{'radios'}}) . " stations).");
+                $done_cb->(1) if $done_cb;
             }
             else {
                 $log->error("Impossible d'écrire dans $filePath : $!");
+                $done_cb->(0, "Erreur d'écriture disque : $!") if $done_cb;
             }
         },
         sub {
             my ($http, $error) = @_;
-            $log->warn("Impossible de télécharger radios.json (le fichier local sera conservé) : $error");
+            $log->error("Erreur réseau lors du téléchargement de radios.json : $error");
+            $done_cb->(0, $error) if $done_cb;
         },
         {
-            timeout => 10,
+            timeout => 15,
         }
     )->get($remote_url);
 }

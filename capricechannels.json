@@ -1,0 +1,5014 @@
+{
+  "channels": [
+    {
+      "id": "abstracthiphop",
+      "title": "Abstract Hip Hop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/abstracthiphop"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/abstracthiphop-c.jpg"    },
+    {
+      "id": "accordion",
+      "title": "Accordion",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/accordion"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/accordeon-c.jpg"    },
+    {
+      "id": "acidjazz",
+      "title": "Acid Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/acidjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/acidjazz-c.jpg"    },
+    {
+      "id": "acousticblues",
+      "title": "Acoustic Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/acousticblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/acousticdlues-c.jpg"    },
+    {
+      "id": "acousticguitar",
+      "title": "Acoustic Guitar",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/acousticguitar"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/acousticguitar-c.jpg"    },
+    {
+      "id": "alternativecountry",
+      "title": "Alternative Country",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/altcountry"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/altcountry-c.jpg"    },
+    {
+      "id": "phonkdriftphonk",
+      "title": "Phonk / Drift Phonk",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/phonk"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/phonk-c.jpg"    },
+    {
+      "id": "alternativerock",
+      "title": "Alternative Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/altrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/altrock-c.jpg"    },
+    {
+      "id": "ambient",
+      "title": "Ambient",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/ambient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ambient-c.jpg"    },
+    {
+      "id": "ambientdub",
+      "title": "Ambient Dub",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/ambientdub"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ambientdub-c.jpg"    },
+    {
+      "id": "aormelodichardrock",
+      "title": "AOR / Melodic Hard Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/aor"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/aor-c.jpg"    },
+    {
+      "id": "arabicpopmusic",
+      "title": "Arabic Pop Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/arabicpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/arabicpop-c.jpg"    },
+    {
+      "id": "artrock",
+      "title": "Art Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/artrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/artrock-c.jpg"    },
+    {
+      "id": "atmosphericambientblackmetal",
+      "title": "Atmospheric / Ambient Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/aabmds"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/abm-c.jpg"    },
+    {
+      "id": "avant-gardejazz",
+      "title": "Avant-Garde Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/avantgardejazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/avantjazz-c.jpg"    },
+    {
+      "id": "avant-gardeexperimentalmetal",
+      "title": "Avant-Garde / Experimental Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/avantgardemetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/avantmetal-c.jpg"    },
+    {
+      "id": "ballroomdance",
+      "title": "Ballroom Dance",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/ballroomdance"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/ballroomdance-c.jpg"    },
+    {
+      "id": "bigband",
+      "title": "Big Band",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/bigband"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/bigband-c.jpg"    },
+    {
+      "id": "blackdeathmetal",
+      "title": "Black Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/blackdeath"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/blackdeath-c.jpg"    },
+    {
+      "id": "blackmetal",
+      "title": "Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/blackmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/blackmetal-c.jpg"    },
+    {
+      "id": "bluegrass",
+      "title": "Bluegrass",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/bluegrass"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/bluegrass-c.jpg"    },
+    {
+      "id": "blues",
+      "title": "Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/blues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/blues-c.jpg"    },
+    {
+      "id": "bluesrock",
+      "title": "Blues Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/bluesrock"
+        }
+      ],
+       "genre": "Rock Music|Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/bluesrock-c.jpg"    },
+    {
+      "id": "bossanova",
+      "title": "Bossa Nova",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/bossanova"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/bossanova-c.jpg"    },
+    {
+      "id": "breakbeat",
+      "title": "Breakbeat",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/breakbeat"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/breakbeat-c.jpg"    },
+    {
+      "id": "britpoppostbritpop",
+      "title": "Britpop / Post Britpop",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/britpop"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/britpop-%D1%81.jpg"    },
+    {
+      "id": "brutaldeathmetal",
+      "title": "Brutal Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/brutaldeathmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/brutal-c.jpg"    },
+    {
+      "id": "celtic",
+      "title": "Celtic",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/celtic"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/celtic-c.jpg"    },
+    {
+      "id": "chicagoblues",
+      "title": "Chicago Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/chicagoblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/chicagoblues-c.jpg"    },
+    {
+      "id": "chillout",
+      "title": "Chill Out",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/chillout"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/chillout-c.jpg"    },
+    {
+      "id": "chiptune",
+      "title": "Chiptune",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/chiptune"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/chiptune-c.jpg"    },
+    {
+      "id": "classical",
+      "title": "Classical",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/classical"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/symphonic-c.jpg"    },
+    {
+      "id": "classicalbaroque",
+      "title": "Classical Baroque",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/baroque"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/baroque-c.jpg"    },
+    {
+      "id": "classicalcrossover",
+      "title": "Classical Crossover",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/classcross"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/classcross-c.jpg"    },
+    {
+      "id": "classicalpiano",
+      "title": "Classical Piano",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/classpiano"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/classicalpiano-c.jpg"    },
+    {
+      "id": "classicrock",
+      "title": "Classic Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/classicrock-c.jpg"    },
+    {
+      "id": "clubdance",
+      "title": "Club Dance",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/clubdance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/clubdance-c.jpg"    },
+    {
+      "id": "computervideogamesmusic",
+      "title": "Computer / Video Games Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/musicgame"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/game-c.jpg"    },
+    {
+      "id": "contemporaryjazz",
+      "title": "Contemporary Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/contemporaryjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/contemporaryjazz-c.jpg"    },
+    {
+      "id": "coolwestcoastjazz",
+      "title": "Cool / West Coast Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/cooljazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/cooljazz-c.jpg"    },
+    {
+      "id": "country",
+      "title": "Country",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/country"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/country-c.jpg"    },
+    {
+      "id": "countryblues",
+      "title": "Country Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/countryblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B|Country Music",
+      "image": "http://radcap.ru/stylegraf/countryblues-c.jpg"    },
+    {
+      "id": "countrypop",
+      "title": "Country Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/countrypop"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/countrypop-c.jpg"    },
+    {
+      "id": "countryrock",
+      "title": "Country Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/countryrock"
+        }
+      ],
+       "genre": "Rock Music|Country Music",
+      "image": "http://radcap.ru/stylegraf/countryrock-c.jpg"    },
+    {
+      "id": "crustpunk",
+      "title": "Crust Punk / Stenchcore",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/crust"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/crust-c.jpg"    },
+    {
+      "id": "dancepop",
+      "title": "Dance Pop",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/dancepop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/dancepop-c.jpg"    },
+    {
+      "id": "dancehallraggamuffin",
+      "title": "Dancehall / Raggamuffin",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/dancehall"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/dancehall-c.jpg"    },
+    {
+      "id": "darkambient",
+      "title": "Dark Ambient",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/darkambient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ritamb-c.jpg"    },
+    {
+      "id": "darkdubstep",
+      "title": "Dark Dubstep",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/darkdubstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/darkdubstep-c.jpg"    },
+    {
+      "id": "darkelectro",
+      "title": "Dark Electro",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/darkelectro"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/darkelektro-c.jpg"    },
+    {
+      "id": "darkneoapocalypticfolk",
+      "title": "Dark/Neo/Apocalyptic Folk",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/darkfolk"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/neofolk-c.jpg"    },
+    {
+      "id": "darkjazz",
+      "title": "Dark Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/darkjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/darkjazz-c.jpg"    },
+    {
+      "id": "darkmetal",
+      "title": "Dark Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/darkmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/darkmetal-c.jpg"    },
+    {
+      "id": "darkpsytrance",
+      "title": "Dark Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/darkpsytrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/darkpsytrance-c.jpg"    },
+    {
+      "id": "darktechno",
+      "title": "Dark Techno",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/darktechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/darktechno-c.jpg"    },
+    {
+      "id": "darkwave",
+      "title": "Dark Wave",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/darkwave"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/darkwave-c.jpg"    },
+    {
+      "id": "deathdoommetal",
+      "title": "Death Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/deathdoom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/deathdoom-c.jpg"    },
+    {
+      "id": "deathmetal",
+      "title": "Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/deathmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/deathmetal-c.jpg"    },
+    {
+      "id": "deathcore",
+      "title": "Deathcore / Melodic Deathcore",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/deathcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/deathcore-c.jpg"    },
+    {
+      "id": "deathstep",
+      "title": "Deathstep",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/deathstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/deathstep-c.jpg"    },
+    {
+      "id": "deephouse",
+      "title": "Deep House",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/deephouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/deephouse-c.jpg"    },
+    {
+      "id": "deltablues",
+      "title": "Delta Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/deltablues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/deltablues-c.jpg"    },
+    {
+      "id": "depressiveblackmetal",
+      "title": "Depressive Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/dsbm"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/depressive-c.jpg"    },
+    {
+      "id": "disco",
+      "title": "Disco",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/disco"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/disco-c.jpg"    },
+    {
+      "id": "dixieland",
+      "title": "Dixieland",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/dixieland"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/dixieland-c.jpg"    },
+    {
+      "id": "doommetal",
+      "title": "Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/doom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/doom-c.jpg"    },
+    {
+      "id": "downtempo",
+      "title": "Downtempo",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/downtempo"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/downtempo-c.jpg"    },
+    {
+      "id": "dreampop",
+      "title": "Dream Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/dreampop"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/dreampop-c.jpg"    },
+    {
+      "id": "dreamtrance",
+      "title": "Dream Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/dreamtrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/dreamtrance-c.jpg"    },
+    {
+      "id": "droneambient",
+      "title": "Drone Ambient",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/droneambient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/droneambient-c.jpg"    },
+    {
+      "id": "dronemetal",
+      "title": "Drone Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/dronemetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/dronemetal-c.jpg"    },
+    {
+      "id": "drum&bass",
+      "title": "Drum & Bass",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/drumbass"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/drumnbass-c.jpg"    },
+    {
+      "id": "drumstep",
+      "title": "Drumstep",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/drumstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/drumstep-c.jpg"    },
+    {
+      "id": "dub",
+      "title": "Dub",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/dub"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/dub-c.jpg"    },
+    {
+      "id": "dubtechno",
+      "title": "Dub Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/dubtechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/dubtechno-c.jpg"    },
+    {
+      "id": "dubstep",
+      "title": "Dubstep",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/dubstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/dubstep-c.jpg"    },
+    {
+      "id": "eastcoastrap",
+      "title": "East Coast Rap",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/eastcoastrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/eastcoastrap-c.jpg"    },
+    {
+      "id": "easylistening",
+      "title": "Easy Listening",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/easylistening"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/easylistening-c.jpg"    },
+    {
+      "id": "ebm",
+      "title": "EBM",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/ebm"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ebm-c.jpg"    },
+    {
+      "id": "electro",
+      "title": "Electro",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/electro"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/electro-c.jpg"    },
+    {
+      "id": "electrohouse",
+      "title": "Electro House",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/electrohouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/electrohouse-c.jpg"    },
+    {
+      "id": "electroclash",
+      "title": "Electroclash",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/electroclash"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/electroclash-c.jpg"    },
+    {
+      "id": "electro-industrial",
+      "title": "Electro-industrial",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/electroindustrial"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/elindustr-c.jpg"    },
+    {
+      "id": "ethnicelectronica",
+      "title": "Ethnic Electronica",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/ethnotronica"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ethnotronica-c.jpg"    },
+    {
+      "id": "eurodisco",
+      "title": "Euro Disco",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/eurodisco"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/eurodisco-c.jpg"    },
+    {
+      "id": "eurohouse",
+      "title": "Euro House",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/eurohouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/eurohouse-c.jpg"    },
+    {
+      "id": "eurodance",
+      "title": "Eurodance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/eurodance"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/eurodance-c.jpg"    },
+    {
+      "id": "experimentalmusic",
+      "title": "Experimental Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/experimentalmusic"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/experimentalmusic-c.jpg"    },
+    {
+      "id": "fareastmusic",
+      "title": "Far Eastern Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/fareast"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/fareast-c.jpg"    },
+    {
+      "id": "femalevocalinmetal",
+      "title": "Female Vocal In Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/femalemetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/femalemetal-c.jpg"    },
+    {
+      "id": "flamenco",
+      "title": "Flamenco",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/flamenco"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/flamenco-c.jpg"    },
+    {
+      "id": "flute",
+      "title": "Flute",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/flute"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/flute-c.jpg"    },
+    {
+      "id": "folkmetal",
+      "title": "Folk Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/folkmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/folkmetal-c.jpg"    },
+    {
+      "id": "folkrock",
+      "title": "Folk Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/folkrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/folkrock-c.jpg"    },
+    {
+      "id": "freejazz",
+      "title": "Free Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/freejazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/freejazz-c.jpg"    },
+    {
+      "id": "chanson",
+      "title": "Chanson",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/frenchchanson"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/frenchchanson-c.jpg"    },
+    {
+      "id": "fullon",
+      "title": "Full On",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/fullon"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/fullon-c.jpg"    },
+    {
+      "id": "funeraldoommetal",
+      "title": "Funeral Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/funeraldoom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/fdm-c.jpg"    },
+    {
+      "id": "funk",
+      "title": "Funk",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/funk"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/funk-c.jpg"    },
+    {
+      "id": "futuregaragechillstepdeepdubstep",
+      "title": "Future Garage/Chillstep/Deep Dubstep",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/futuregarage"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/chillstep-c.jpg"    },
+    {
+      "id": "futurepop",
+      "title": "Futurepop",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/futurepop"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/futurepop-c.jpg"    },
+    {
+      "id": "gangstarap",
+      "title": "Gangsta Rap",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/gangstarap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/gangsta-c.jpg"    },
+    {
+      "id": "garagerock",
+      "title": "Garage Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/garagerock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/garagerock-c.jpg"    },
+    {
+      "id": "glamrock",
+      "title": "Glam Rock / Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/glam"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/glamrock-c.jpg"    },
+    {
+      "id": "glitch",
+      "title": "Glitch",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/glitch"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/glitch-c.jpg"    },
+    {
+      "id": "goatrance",
+      "title": "Goa Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/goatrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/goa-c.jpg"    },
+    {
+      "id": "gospelspiritualsmusic",
+      "title": "Gospel / Spirituals Music",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/gospel"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/gospel-c.jpg"    },
+    {
+      "id": "gothicmetal",
+      "title": "Gothic Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/gothicmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/gothicmetal-c.jpg"    },
+    {
+      "id": "gothicrock",
+      "title": "Gothic Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/gothicrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/gothicrock-c.jpg"    },
+    {
+      "id": "grime",
+      "title": "Grime",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/grime"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/grime-c.jpg"    },
+    {
+      "id": "grindcore",
+      "title": "Grindcore / Deathgrind",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/grindcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/grindcore-c.jpg"    },
+    {
+      "id": "groovemetal",
+      "title": "Groove Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/groovemetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/groovemetal-c.jpg"    },
+    {
+      "id": "grunge",
+      "title": "Grunge",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/grunge"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/grunge-c.jpg"    },
+    {
+      "id": "guitarjazz",
+      "title": "Guitar Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/guitarjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/guitarjazz-c.jpg"    },
+    {
+      "id": "hammondorgan",
+      "title": "Hammond Organ",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/hammond"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/hammond-c.jpg"    },
+    {
+      "id": "happyhardcore",
+      "title": "Happy Hardcore",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/happyhardcore"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ukhardcore-c.jpg"    },
+    {
+      "id": "hardbop",
+      "title": "Hard Bop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/hardbop"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/hardbop-c.jpg"    },
+    {
+      "id": "hardrock",
+      "title": "Hard Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/hardrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/hardrock-c.jpg"    },
+    {
+      "id": "hardtrance",
+      "title": "Hard Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/hardtrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/hardtrance-c.jpg"    },
+    {
+      "id": "hardcoremelodichardcore",
+      "title": "Hardcore / Melodic Hardcore",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/hardcoremetal"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/hardcore-c.jpg"    },
+    {
+      "id": "hardcoretechno",
+      "title": "Hardcore Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/hardcoretech"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/hardtechno-c.jpg"    },
+    {
+      "id": "hardstyletrance",
+      "title": "Hardstyle Trance",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/hardstyle"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/hardtrance-c.jpg"    },
+    {
+      "id": "harmonicablues",
+      "title": "Harmonica Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/harpblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/harmonicablues-c.jpg"    },
+    {
+      "id": "heavyblues",
+      "title": "Heavy Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/heavyblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/hardblues-c.jpg"    },
+    {
+      "id": "heavymetal",
+      "title": "Heavy Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/heavymetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/heavymetal-c.jpg"    },
+    {
+      "id": "hip-hop",
+      "title": "Hip-Hop",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/hiphop"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/hiphop-c.jpg"    },
+    {
+      "id": "house",
+      "title": "House",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/house"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/house-c.jpg"    },
+    {
+      "id": "idm",
+      "title": "IDM",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/idm"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/idm-c.jpg"    },
+    {
+      "id": "indiancinemamusic",
+      "title": "Indian Cinema Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/indiancinema"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/indiancinema-c.jpg"    },
+    {
+      "id": "indianclassicalfolkethnic",
+      "title": "Indian Classical / Folk / Ethnic",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/indianfolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/indian-c.jpg"    },
+    {
+      "id": "indieelectronic",
+      "title": "Indie Electronic",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/indieelectronic"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/indieelectronic-c.jpg"    },
+    {
+      "id": "indiefolk",
+      "title": "Indie Folk",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/indiefolk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/indiefolk-c.jpg"    },
+    {
+      "id": "indierock",
+      "title": "Indie Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/indierock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/indierock-c.jpg"    },
+    {
+      "id": "indietweepop",
+      "title": "Indie / Twee Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/indiepop"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/twee-c.jpg"    },
+    {
+      "id": "industrial",
+      "title": "Industrial",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/industrial"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/industrial-c.jpg"    },
+    {
+      "id": "industrialmetal",
+      "title": "Industrial Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/industrialmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/industrialmetal-c.jpg"    },
+    {
+      "id": "industrialrock",
+      "title": "Industrial Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/industrialrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/industrialrock-c.jpg"    },
+    {
+      "id": "instrumental",
+      "title": "Instrumental",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/instrumental"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/instrumental-c.jpg"    },
+    {
+      "id": "instrumentalhip-hop",
+      "title": "Instrumental Hip-Hop",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/instrumentalhiphop"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/instrumentalhiphop-c.jpg"    },
+    {
+      "id": "instrumentalmetal",
+      "title": "Instrumental Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/instrumentalmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/instrmetal-c.jpg"    },
+    {
+      "id": "instrumentalrock",
+      "title": "Instrumental Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/instrumentalrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/instrumentalrock-c.jpg"    },
+    {
+      "id": "italodisco",
+      "title": "Italo Disco",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/italodisco"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/italodisco-c.jpg"    },
+    {
+      "id": "jazz",
+      "title": "Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/jazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/jazz-c.jpg"    },
+    {
+      "id": "jazzfusion",
+      "title": "Jazz Fusion",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/jazzfusion"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/jazzfusion-c.jpg"    },
+    {
+      "id": "jazzmanouche",
+      "title": "Jazz Manouche",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/manouche"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/manouche-c.jpg"    },
+    {
+      "id": "jazzpop",
+      "title": "Jazz Pop",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/jazzpop"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/jazzpop-c.jpg"    },
+    {
+      "id": "jazzrock",
+      "title": "Jazz Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/jazzrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/jazzrock-c.jpg"    },
+    {
+      "id": "jazz-funk",
+      "title": "Jazz-Funk",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/jazzfunk"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/jazzfunk-c.jpg"    },
+    {
+      "id": "j-pop",
+      "title": "J-Pop (Japanese Pop)",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/jpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/jpop-c.jpg"    },
+    {
+      "id": "j-rock",
+      "title": "J-Rock (Japanese Rock)",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/jrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/jrock-c.jpg"    },
+    {
+      "id": "k-pop",
+      "title": "K-Pop (Korean Pop)",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/kpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/kpop-c.jpg"    },
+    {
+      "id": "krautrock",
+      "title": "Krautrock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/krautrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/krautrock-c.jpg"    },
+    {
+      "id": "latinjazz",
+      "title": "Latin Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/latinjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/latinjazz-c.jpg"    },
+    {
+      "id": "latinpop",
+      "title": "Latin Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/latinpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/latinpop-c.jpg"    },
+    {
+      "id": "liquidfunk",
+      "title": "Liquid Funk",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/liquidfunk"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/intelligent-c.jpg"    },
+    {
+      "id": "lo-fi",
+      "title": "Lo-Fi",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/lo-fi"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/lofi-c.jpg"    },
+    {
+      "id": "lounge",
+      "title": "Lounge",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/lounge"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/lounge-c.jpg"    },
+    {
+      "id": "mainstreamjazz",
+      "title": "Mainstream Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/mainstreamjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/mainstreamjazz-c.jpg"    },
+    {
+      "id": "classicalchoralvocalmusic",
+      "title": "Classical Choral / Vocal Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/chorus"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/choral-c.jpg"    },
+    {
+      "id": "mathmetaldjent",
+      "title": "Math Metal / Djent",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/mathmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/mathmetal-c.jpg"    },
+    {
+      "id": "meditationmusic",
+      "title": "Meditation Music",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/meditation"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/meditation-c.jpg"    },
+    {
+      "id": "melodicblackmetal",
+      "title": "Melodic Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/melodicblackmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/mbm-c.jpg"    },
+    {
+      "id": "melodicdeathmetal",
+      "title": "Melodic Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/melodicdeath"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/mdm-c.jpg"    },
+    {
+      "id": "metalcore",
+      "title": "Metalcore",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/metalcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/metalcore-c.jpg"    },
+    {
+      "id": "metalstepbrostepmetaldubstep",
+      "title": "Metalstep/Brostep/Metal Dubstep",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/metalstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/metalstep-c.jpg"    },
+    {
+      "id": "middleeastmusic",
+      "title": "Middle Eastern Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/middleeast"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/middleeast-c.jpg"    },
+    {
+      "id": "minimaltechhouse",
+      "title": "Minimal Tech House",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/mintechhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/mintechhouse-c.jpg"    },
+    {
+      "id": "minimaltechno",
+      "title": "Minimal Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/mintechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/mintech-c.jpg"    },
+    {
+      "id": "miscellaneous",
+      "title": "Miscellaneous",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/misc"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/misc-c.jpg"    },
+    {
+      "id": "modernclassical",
+      "title": "Modern Classical",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/modernclassical"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/modernclass-c.jpg"    },
+    {
+      "id": "moderncreative",
+      "title": "Modern Creative",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/mcreative"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/mcreative-c.jpg"    },
+    {
+      "id": "modernelectricblues",
+      "title": "Modern Electric Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/electricblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/electricblues-c.jpg"    },
+    {
+      "id": "nativeamerican",
+      "title": "Native American",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/nativeamerican"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/natam-c.jpg"    },
+    {
+      "id": "neoclassical",
+      "title": "Neoclassical",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/neoclassical"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/neoclassicalmusic-c.jpg"    },
+    {
+      "id": "neoclassicalmetal",
+      "title": "Neoclassical Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/neoclassicalmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/neoclassmet-c.jpg"    },
+    {
+      "id": "neo-progressiverock",
+      "title": "Neo-Progressive Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/neoprogrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/neoprogrock-c.jpg"    },
+    {
+      "id": "neurofunk",
+      "title": "Neurofunk",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/neurofunk"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/neurofunk-c.jpg"    },
+    {
+      "id": "newage",
+      "title": "New Age",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/newage"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/newage-c.jpg"    },
+    {
+      "id": "newwave",
+      "title": "New Wave",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/newwave"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/newwave-c.jpg"    },
+    {
+      "id": "nujazz",
+      "title": "Nu Jazz / Future Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/nujazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/nujazz-c.jpg"    },
+    {
+      "id": "alternativenumetal",
+      "title": "Alternative / Nu Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/numetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/numetal-c.jpg"    },
+    {
+      "id": "nu-disco",
+      "title": "Nu Disco",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/nudisco"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/nudisco-c.jpg"    },
+    {
+      "id": "oi!streetpunk",
+      "title": "Oi! /Street Punk",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/oistreetpunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/oi-c.jpg"    },
+    {
+      "id": "oldies",
+      "title": "Oldies",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/oldies"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/oldies-c.jpg"    },
+    {
+      "id": "opera",
+      "title": "Opera",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/opera"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/opera-c.jpg"    },
+    {
+      "id": "organclassical",
+      "title": "Organ Classical",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/organ"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/organ-c.jpg"    },
+    {
+      "id": "orientalmetal",
+      "title": "Oriental Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/orientalmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/orientalmetal-c.jpg"    },
+    {
+      "id": "orthodoxspiritualmusic",
+      "title": "Orthodox Spiritual Music",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/orthodox"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/orthodox-c.jpg"    },
+    {
+      "id": "paganmetal",
+      "title": "Pagan Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/paganmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/pagan-c.jpg"    },
+    {
+      "id": "piano",
+      "title": "Piano",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/piano"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/piano-c.jpg"    },
+    {
+      "id": "pianoblues",
+      "title": "Piano Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/pianoblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/pianoblues-c.jpg"    },
+    {
+      "id": "pianojazzstrade",
+      "title": "Piano Jazz / Strade",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/pianojazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/pianojazz-c.jpg"    },
+    {
+      "id": "pop",
+      "title": "Pop Music",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/pop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/pop-c.jpg"    },
+    {
+      "id": "popballads",
+      "title": "Pop Ballads",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/popballads"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/popballads-c.jpg"    },
+    {
+      "id": "80'smusiccollection",
+      "title": "80's Music Collection",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/pop80"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/80s-c.jpg"    },
+    {
+      "id": "popmusicussr",
+      "title": "Pop Music of the USSR",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/ussr"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/ussr-c.jpg"    },
+    {
+      "id": "poppunk",
+      "title": "Pop Punk",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/poppunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/poppunk-c.jpg"    },
+    {
+      "id": "poprock",
+      "title": "Pop Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/poprock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/poprock-c.jpg"    },
+    {
+      "id": "postbop",
+      "title": "Post Bop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/postbop"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/postbop-c.jpg"    },
+    {
+      "id": "postgrunge",
+      "title": "Post Grunge",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/postgrunge"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/postgrunge-c.jpg"    },
+    {
+      "id": "posthardcore",
+      "title": "Post Hardcore",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/posthardcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/posthardcore-c.jpg"    },
+    {
+      "id": "postmetal",
+      "title": "Post Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/postmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/postmetal-c.jpg"    },
+    {
+      "id": "postrock",
+      "title": "Post Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/postrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/postrock-c.jpg"    },
+    {
+      "id": "post-punk",
+      "title": "Post-Punk",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/postpunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/postpunk-c.jpg"    },
+    {
+      "id": "powermetal",
+      "title": "Power Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/powermetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/powermetal-c.jpg"    },
+    {
+      "id": "progressiveblackpost-blackblackgaze",
+      "title": "Progressive Black/Post-Black/Blackgaze",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/postblack"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/postblack-c.jpg"    },
+    {
+      "id": "progressivedeathmetal",
+      "title": "Progressive Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/progdeath"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/progdeath-c.jpg"    },
+    {
+      "id": "progressivehouse",
+      "title": "Progressive House",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/proghouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/proghouse-c.jpg"    },
+    {
+      "id": "progressivemetal",
+      "title": "Progressive Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/progmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/progmetal-c.jpg"    },
+    {
+      "id": "progressivepsytrance",
+      "title": "Progressive Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/psyprog"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/psyprog-c.jpg"    },
+    {
+      "id": "progressiverock",
+      "title": "Progressive Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/progressiverock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/progrock-c.jpg"    },
+    {
+      "id": "progressivetrance",
+      "title": "Progressive Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/progtrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/progtrance-c.jpg"    },
+    {
+      "id": "psybient",
+      "title": "Psybient",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/psybient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/psybient-c.jpg"    },
+    {
+      "id": "psychedelicrock",
+      "title": "Psychedelic Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/psychedelicrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/psychedelicrock-c.jpg"    },
+    {
+      "id": "psychobilly",
+      "title": "Psychobilly",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/psychobilly"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/psychobilly-c.jpg"    },
+    {
+      "id": "psytrance",
+      "title": "Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/psytrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/psytrance-c.jpg"    },
+    {
+      "id": "pumpinghouse",
+      "title": "Pumping House",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/pumpinghouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/pumpinghouse-c.jpg"    },
+    {
+      "id": "punk",
+      "title": "Punk",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/punk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/punkrock-c.jpg"    },
+    {
+      "id": "r&b",
+      "title": "R&B",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rnb"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/rnb-c.jpg"    },
+    {
+      "id": "rap",
+      "title": "Rap",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/rap-c.jpg"    },
+    {
+      "id": "rapcore",
+      "title": "Rapcore",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/rapcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/rapcore-c.jpg"    },
+    {
+      "id": "reggae",
+      "title": "Reggae",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/reggae"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/reggae-c.jpg"    },
+    {
+      "id": "relaxationmusic",
+      "title": "Relaxation Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/relaxation"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/relax-c.jpg"    },
+    {
+      "id": "retrowave",
+      "title": "Retrowave",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/retrowave"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/retrowave-c.jpg"    },
+    {
+      "id": "riddimdubstep",
+      "title": "Riddim Dubstep",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/riddimdubstep"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/riddimdubstep-c.jpg"    },
+    {
+      "id": "rock&roll",
+      "title": "Rock & Roll",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rockroll"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rocknroll-c.jpg"    },
+    {
+      "id": "rockballads",
+      "title": "Rock Ballads",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rockballads"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rockballads-c.jpg"    },
+    {
+      "id": "rockabilly",
+      "title": "Rockabilly",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/rockabilly"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rockabilly-c.jpg"    },
+    {
+      "id": "romanticmusiccollection",
+      "title": "Romantic Music Collection",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/romantic"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/romantic-c.jpg"    },
+    {
+      "id": "rootsreggae",
+      "title": "Roots Reggae",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/rootsreggae"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/rootsreggae-c.jpg"    },
+    {
+      "id": "russianclubdance",
+      "title": "Russian Club Dance",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/clubru"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/clubru-c.jpg"    },
+    {
+      "id": "russianfolk",
+      "title": "Russian Folk",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/russianfolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/russian-c.jpg"    },
+    {
+      "id": "russianfolkrock",
+      "title": "Russian Folk Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/folkrockru"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/folkrockru-c.jpg"    },
+    {
+      "id": "russianmilitarysongs",
+      "title": "Russian Military Songs",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/rusmilsong"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/rusmilsong-c.jpg"    },
+    {
+      "id": "russianpoetry",
+      "title": "Russian Poetry",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/poetryru"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/poetry-c.jpg"    },
+    {
+      "id": "russianpop",
+      "title": "Russian Pop",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/popru"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/popru-c.jpg"    },
+    {
+      "id": "russianpop80's&90's",
+      "title": "Russian Pop Music 1980-1990's",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/80ru"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/80ru-c.jpg"    },
+    {
+      "id": "russianpunk",
+      "title": "Russian Punk",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/punkru"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/punkrockru-c.jpg"    },
+    {
+      "id": "russianrap",
+      "title": "Russian Rap",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rapru"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/rapru-c.jpg"    },
+    {
+      "id": "russianrock",
+      "title": "Russian Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/rockru"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rockru-c.jpg"    },
+    {
+      "id": "salsa",
+      "title": "Salsa",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/salsa"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/salsa-c.jpg"    },
+    {
+      "id": "saxophone",
+      "title": "Saxophone",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/saxophone"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/saxophone-c.jpg"    },
+    {
+      "id": "screamoemo",
+      "title": "Emocore / Screamo / Emo Violence",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/screamoemo"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/emocore-c.jpg"    },
+    {
+      "id": "sensual",
+      "title": "Sensual",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/erotic"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/ero-c.jpg"    },
+    {
+      "id": "shoegazing",
+      "title": "Shoegazing",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/shoegazing"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/shoegazing-c.jpg"    },
+    {
+      "id": "ska",
+      "title": "Ska",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/ska"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/ska-c.jpg"    },
+    {
+      "id": "ska-punkcore",
+      "title": "Ska-Punk / Core",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/skapunk"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/skapunk-c.jpg"    },
+    {
+      "id": "sludgemetal",
+      "title": "Sludge Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/sludgemetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/sludgemetal-c.jpg"    },
+    {
+      "id": "smoothjazz",
+      "title": "Smooth Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/smoothjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/smoothjazz-c.jpg"    },
+    {
+      "id": "soul",
+      "title": "Soul",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/soul"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/soul-c.jpg"    },
+    {
+      "id": "soulblues",
+      "title": "Soul Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/soulblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/soulblues-c.jpg"    },
+    {
+      "id": "souljazz",
+      "title": "Soul Jazz",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/souljazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/souljazz-c.jpg"    },
+    {
+      "id": "soulfulhouse",
+      "title": "Soulful House",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/soulfulhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/soulfulhouse-c.jpg"    },
+    {
+      "id": "soundofnature",
+      "title": "Sound Of Nature",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/soundnat"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/soundsnat-c.jpg"    },
+    {
+      "id": "southernraphip-hop",
+      "title": "Southern Rap / Hip-Hop",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/southernrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/southernrap-c.jpg"    },
+    {
+      "id": "southernrock",
+      "title": "Southern Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/southernrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/southernrock-c.jpg"    },
+    {
+      "id": "spacemusic",
+      "title": "Space Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/spacemusic"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/spacemusic-c.jpg"    },
+    {
+      "id": "spacerock",
+      "title": "Space Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/spacerock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/spacerock-c.jpg"    },
+    {
+      "id": "spacesynth",
+      "title": "Spacesynth",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/spacesynth"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/spacesynth-c.jpg"    },
+    {
+      "id": "speedmetal",
+      "title": "Speed Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/speedmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/speedmetal-c.jpg"    },
+    {
+      "id": "stonerstonerdoommetal",
+      "title": "Stoner / Stoner Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/stonermetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/stonermetal-c.jpg"    },
+    {
+      "id": "stonerrock",
+      "title": "Stoner Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/stonerrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/stonerrock-c.jpg"    },
+    {
+      "id": "strings",
+      "title": "Strings",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/strings"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/strings-c.jpg"    },
+    {
+      "id": "surfrock",
+      "title": "Surf Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/surfrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/surfrock-c.jpg"    },
+    {
+      "id": "swing",
+      "title": "Swing",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/swing"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/swing-c.jpg"    },
+    {
+      "id": "symphonicblackmetal",
+      "title": "Symphonic Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/symphonicblackmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/symphoblack-c.jpg"    },
+    {
+      "id": "symphonicmetal",
+      "title": "Symphonic Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/symphometal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/symphonicmetal-c.jpg"    },
+    {
+      "id": "symphonicrock",
+      "title": "Symphonic Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/symphorock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/symphrock-c.jpg"    },
+    {
+      "id": "symphony",
+      "title": "Symphony",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/symphony"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/symphony-c.jpg"    },
+    {
+      "id": "synthpop",
+      "title": "Synthpop",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/synthpop"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/synthpop-c.jpg"    },
+    {
+      "id": "tango",
+      "title": "Tango",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/tango"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/tango-c.jpg"    },
+    {
+      "id": "technicaldeathmetal",
+      "title": "Technical Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/techdeathmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/tdm-c.jpg"    },
+    {
+      "id": "techno",
+      "title": "Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/techno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/techno-c.jpg"    },
+    {
+      "id": "thrashmetal",
+      "title": "Thrash Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/thrashmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/thrash-c.jpg"    },
+    {
+      "id": "traditionalelectronic",
+      "title": "Traditional Electronic",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/tradelectronic"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/traditionalelectronic-c.jpg"    },
+    {
+      "id": "trance",
+      "title": "Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/trance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/trance-c.jpg"    },
+    {
+      "id": "trip-hop",
+      "title": "Trip-Hop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/triphop"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/triphop-c.jpg"    },
+    {
+      "id": "undergroundrap",
+      "title": "Underground Rap",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/undergroundrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/undergroundrap-c.jpg"    },
+    {
+      "id": "upliftingtrance",
+      "title": "Uplifting Trance",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/upliftingtrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/upliftingtrance-c.jpg"    },
+    {
+      "id": "vikingmetal",
+      "title": "Viking Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/vikingmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/vikingmetal-c.jpg"    },
+    {
+      "id": "vocal",
+      "title": "Vocal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/vocal"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/vocal-c.jpg"    },
+    {
+      "id": "vocaljazz",
+      "title": "Vocal Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/vocaljazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/vocaljazz-c.jpg"    },
+    {
+      "id": "vocaltrance",
+      "title": "Vocal Trance",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/vocaltrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/vocaltrance-c.jpg"    },
+    {
+      "id": "witchhouse",
+      "title": "Witch House",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/witchhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/witchhouse-c.jpg"    },
+    {
+      "id": "бардовскаяпесня",
+      "title": "Бардовская песня",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/bardru"
+        }
+      ],
+       "genre": "Russian songs",
+      "image": "http://radcap.ru/stylegraf/bard-c.jpg"    },
+    {
+      "id": "постшансон",
+      "title": "Постшансон",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/postshanson"
+        }
+      ],
+       "genre": "Russian songs",
+      "image": "http://radcap.ru/stylegraf/postshanson-c.jpg"    },
+    {
+      "id": "русскийроманс",
+      "title": "Русский Романс",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/romanceru"
+        }
+      ],
+       "genre": "Russian songs",
+      "image": "http://radcap.ru/stylegraf/romance-c.jpg"    },
+    {
+      "id": "цыганскаяпесня",
+      "title": "Цыганская песня",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/gypsyru"
+        }
+      ],
+       "genre": "Russian songs",
+      "image": "http://radcap.ru/stylegraf/gypsyru-c.jpg"    },
+    {
+      "id": "шансон",
+      "title": "Шансон",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/shansonru"
+        }
+      ],
+       "genre": "Russian songs",
+      "image": "http://radcap.ru/stylegraf/shansonru-c.jpg"    },
+    {
+      "id": "noiserock",
+      "title": "Noise Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/noiserock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/noiserock-c.jpg"    },
+    {
+      "id": "mathrock",
+      "title": "Math Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/mathrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/mathrock-c.jpg"    },
+    {
+      "id": "contemporaryclassical",
+      "title": "Contemporary Classical",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/contclass"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/contclass-c.jpg"    },
+    {
+      "id": "jazzrapjazzyhip-hop",
+      "title": "Jazz Rap / Jazzy Hip-Hop",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/jazzrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/jazzrap-c.jpg"    },
+    {
+      "id": "ethnoworldjazz",
+      "title": "Ethno / World Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/ethnojazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/ethnojazz-c.jpg"    },
+    {
+      "id": "eurobeathi-nrg",
+      "title": "Eurobeat / Hi-NRG",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/eurobeat"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/eurobeat-c.jpg"    },
+    {
+      "id": "brokenbeat",
+      "title": "Broken Beat",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/brokenbeat"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/brokenbeat-c.jpg"    },
+    {
+      "id": "suomisaundifreeformpsytrance",
+      "title": "Suomisaundi / Freeform Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/suomisaundi"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/suomisaundi-c.jpg"    },
+    {
+      "id": "horrorpunk",
+      "title": "Horror Punk",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/horrorpunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/horrorpunk-c.jpg"    },
+    {
+      "id": "breakcore",
+      "title": "Breakcore",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/breakcore"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/breakcore-c.jpg"    },
+    {
+      "id": "chamberbaroquepoprock",
+      "title": "Chamber/Baroque Pop/Rock",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/chamberpop"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/chamberpop-c.jpg"    },
+    {
+      "id": "avant-prog",
+      "title": "Avant-Prog / Rock in opposition (RIO) / Canterbuery Scene / Zeuhl",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/avantprog"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/avantprog-c.jpg"    },
+    {
+      "id": "acidhouse",
+      "title": "Acid House",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/acid"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/acid-c.png"    },
+    {
+      "id": "trailermusic",
+      "title": "Trailer Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/trailer"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/trailer-c.jpg"    },
+    {
+      "id": "electronicore",
+      "title": "Electronicore / Trancecore",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/electronicore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/electronicore-c.jpg"    },
+    {
+      "id": "blackblackenddoommetal",
+      "title": "Black / Blackend Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/blackdoom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/blackdoom-c.jpg"    },
+    {
+      "id": "ambientintelligenttechno",
+      "title": "Ambient / Intelligent Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/ambienttechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ambienttechno-c.jpg"    },
+    {
+      "id": "gothicdoommetal",
+      "title": "Gothic Doom Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/gothdoommet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/gothicdoom-c.jpg"    },
+    {
+      "id": "rocksteadyloversrock",
+      "title": "Rocksteady / Lovers Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/rocksteady"
+        }
+      ],
+       "genre": "Reggae / Ska",
+      "image": "http://radcap.ru/stylegraf/rocksteady-c.jpg"    },
+    {
+      "id": "hardcoreraphorrorcore",
+      "title": "Hardcore Rap / Horrorcore",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/hardcorerap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/hardcorerap-c.jpg"    },
+    {
+      "id": "texasblues",
+      "title": "Texas Blues",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/texasblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/texasblues-c.jpg"    },
+    {
+      "id": "crossoverprog",
+      "title": "Crossover Prog",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/crossoverprog"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/crossoverprog-c.jpg"    },
+    {
+      "id": "eclecticprog",
+      "title": "Eclectic Prog",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/eclecticprog"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/eclecticprog-c.jpg"    },
+    {
+      "id": "heavyhardprog",
+      "title": "Heavy / Hard Prog",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/heavyprog"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/heavyprog-c.jpg"    },
+    {
+      "id": "pianorockpop",
+      "title": "Piano Rock / Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/pianorock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/pianorock-c.jpg"    },
+    {
+      "id": "melodicmetalcore",
+      "title": "Melodic Metalcore",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/melodicmetalcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/melodicmetalcore-c.jpg"    },
+    {
+      "id": "progressivemetalcore",
+      "title": "Progressive Metalcore",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/progmetalcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/progmetalcore-c.jpg"    },
+    {
+      "id": "beatdownmoshcore",
+      "title": "Beatdown / Moshcore / Downtempo Hardcore / Metalcore",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/beatdown"
+        }
+      ],
+      "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/beatdown-c.jpg"    },
+    {
+      "id": "martialindustrialmilitarypop",
+      "title": "Martial Industrial / Military Pop",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/martialindustrial"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/martialindustrial-c.jpg"    },
+    {
+      "id": "heavypowermetal",
+      "title": "Heavy Power Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/heavypowermetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/heavypowermetal-c.jpg"    },
+    {
+      "id": "progressivepowermetal",
+      "title": "Progressive Power Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/progpowermetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/progpowermetal-c.jpg"    },
+    {
+      "id": "epicmetal",
+      "title": "Epic Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/epicmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/epicmetal-c.jpg"    },
+    {
+      "id": "powerrhythmicnoisedbm(distortedbeatmusic)",
+      "title": "Power/Rhythmic Noise/DBM (Distorted Beat Music)",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/powernoise"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/powernoise-c.jpg"    },
+    {
+      "id": "nwobhm(newwaveofbritishheavymetal)",
+      "title": "NWOBHM (New Wave Of British Heavy Metal)",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/nwobhm"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/nwobhm-c.jpg"    },
+    {
+      "id": "animeostscore",
+      "title": "Anime OST / Score",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/anime"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/anime-c.jpg"    },
+    {
+      "id": "chamberjazz",
+      "title": "Chamber Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/chamberjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/chamberjazz-c.jpg"    },
+    {
+      "id": "heavypsychedelic",
+      "title": "Heavy Psychedelic",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/heavypsych"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/heavypsych-c.jpg"    },
+    {
+      "id": "balkanmusic",
+      "title": "Balkan Music",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/balkan"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/balkan-c.jpg"    },
+    {
+      "id": "jewishmusicklezmer",
+      "title": "Jewish Music / Klezmer",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/klezmer"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/klezmer-c.jpg"    },
+    {
+      "id": "greekmusiclaika",
+      "title": "Laiko / Greek Music",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/laika"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/laika-c.jpg"    },
+    {
+      "id": "leftfield",
+      "title": "Leftfield",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/leftfield"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/leftfield-c.jpg"    },
+    {
+      "id": "africanfolkethnic",
+      "title": "African Folk / Ethnic",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/africanfolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/africanfolk-c.jpg"    },
+    {
+      "id": "caucasianmusic",
+      "title": "Caucasian Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/caucasus"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/caucasus-c.jpg"    },
+    {
+      "id": "honky-tonk",
+      "title": "Honky-Tonk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/honkytonk"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/honkytonk-c.jpg"    },
+    {
+      "id": "americana",
+      "title": "Americana",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/americana"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/americana-c.jpg"    },
+    {
+      "id": "darkcabaret",
+      "title": "Dark Cabaret",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/darkcabaret"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/darkcabaret-c.jpg"    },
+    {
+      "id": "twist",
+      "title": "Twist",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/twist"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/twist-c.jpg"    },
+    {
+      "id": "melodicheavymetal",
+      "title": "Melodic Heavy Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/melodicheavy"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/melodicheavy-c.jpg"    },
+    {
+      "id": "melodicpowermetal",
+      "title": "Melodic Power Metal",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/melodicpower"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/melodicpower-c.jpg"    },
+    {
+      "id": "musicofsiberiamongolia",
+      "title": "Music Of Siberia / Mongolia",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/siberia"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/siberia-c.jpg"    },
+    {
+      "id": "slowcoresadcore",
+      "title": "Slowcore / Sadcore",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/slowcore"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/slowcore-c.jpg"    },
+    {
+      "id": "bebopbop",
+      "title": "Bebop / Bop",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/bebop"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/bebop-c.jpg"    },
+    {
+      "id": "thrashdeathmetal",
+      "title": "Thrash Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/thrashdeath"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/thrashdeath-c.jpg"    },
+    {
+      "id": "westernswing",
+      "title": "Western Swing",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/westernswing"
+        }
+      ],
+       "genre": "Country Music",
+      "image": "http://radcap.ru/stylegraf/westernswing-c.jpg"    },
+    {
+      "id": "christianrock",
+      "title": "Christian Rock",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/christianrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/christianrock-c.jpg"    },
+    {
+      "id": "musiqueconcreteacousmaticelectroacoustic",
+      "title": "Musique Concrete/Acousmatic/Electroacoustic",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/musiqueconcrete"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/concrete-c.jpg"    },
+    {
+      "id": "popsoul",
+      "title": "Pop Soul",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/popsoul"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/popsoul-c.jpg"    },
+    {
+      "id": "renaissancemusic",
+      "title": "Renaissance Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/renaissance"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/renaissance-c.jpg"    },
+    {
+      "id": "medievalmusic",
+      "title": "Medieval Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/medieval"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/medieval-c.jpg"    },
+    {
+      "id": "chambermusic",
+      "title": "Chamber Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/chamber"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/chamber-c.jpg"    },
+    {
+      "id": "clavecin",
+      "title": "Clavecin",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/clavecin"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/clavecin-c.jpg"    },
+    {
+      "id": "edmtrap",
+      "title": "EDM Trap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/edmtrap"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/edmtrap-c.jpg"    },
+    {
+      "id": "cello",
+      "title": "Cello",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/cello"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/cello-c.jpg"    },
+    {
+      "id": "violin",
+      "title": "Violin",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/violin"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/violin-c.jpg"    },
+    {
+      "id": "jumpblues",
+      "title": "Jump Blues",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/jumpblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/jumpblues-c.jpg"    },
+    {
+      "id": "louisianaswampneworleanblues",
+      "title": "Louisiana / Swamp / New Orlean Blues",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/louisianablues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/swampblues-c.jpg"    },
+    {
+      "id": "neuedeutschehärte",
+      "title": "Neue Deutsche Härte",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/ndh"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/ndh-c.jpg"    },
+    {
+      "id": "italopop",
+      "title": "Italo Pop",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/italopop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/italopop-c.jpg"    },
+    {
+      "id": "futurebasschilltrap",
+      "title": "Future Bass / Chill Trap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/futurebass"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/futurebass-c.jpg"    },
+    {
+      "id": "genre&soundecmrecords",
+      "title": "Style & Sound ECM Records",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/ecmrecords"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/ecm-c.jpg"    },
+    {
+      "id": "indianspiritualmusicmantras",
+      "title": "Indian Spiritual Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/mantras"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/mantras-c.jpg"    },
+    {
+      "id": "slideguitar",
+      "title": "Slide Guitar",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/slideguitar"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/slideguitar-%D1%81.jpg"    },
+    {
+      "id": "clarinetbassoonoboe",
+      "title": "Clarinet/Bassoon/Oboe",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/clarinet"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/clarinet-c.jpg"    },
+    {
+      "id": "classicalguitar",
+      "title": "Classical Guitar",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/classguitar"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/classguitar-c.jpg"    },
+    {
+      "id": "enigmaticmysticpop",
+      "title": "Enigmatic / Mystic Pop",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/enigmatic"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/enigmatic-c.jpg"    },
+    {
+      "id": "harp",
+      "title": "Harp",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/harp"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/harp-c.jpg"    },
+    {
+      "id": "memphisrap",
+      "title": "Memphis Rap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/memphisrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/memphisrap-c.jpg"    },
+    {
+      "id": "progressivefolk",
+      "title": "Progressive Folk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/progfolk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/progfolk-c.jpg"    },
+    {
+      "id": "psychedelicfolk",
+      "title": "Psychedelic Folk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/psychfolk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/psychfolk-c.jpg"    },
+    {
+      "id": "christiansacredmusic",
+      "title": "Christian Sacred Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/sacred"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/sacred-c.jpg"    },
+    {
+      "id": "detroittechnotechhouse",
+      "title": "Detroit Techno / Tech House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/detroittechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/detroittechno-c.jpg"    },
+    {
+      "id": "etherealwave",
+      "title": "Ethereal Wave",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/ethereal"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/ethereal-c.jpg"    },
+    {
+      "id": "progressiveheavymetal",
+      "title": "Progressive Heavy Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/progheavy"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/progheavymet-c.jpg"    },
+    {
+      "id": "symphonicpowermetal",
+      "title": "Symphonic Power Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/symphopower"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/symphopower-c.jpg"    },
+    {
+      "id": "thirdstream",
+      "title": "Third Stream",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/thirdstream"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/thirdstream-c.jpg"    },
+    {
+      "id": "thrashheavymetal",
+      "title": "Thrash Heavy Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/thrashheavy"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/thrashheavy-c.jpg"    },
+    {
+      "id": "tribalhouse",
+      "title": "Tribal House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/tribalhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/tribalhouse-c.jpg"    },
+    {
+      "id": "balearichouse",
+      "title": "Balearic House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/balearichouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/balearichouse-c.jpg"    },
+    {
+      "id": "c-popchinesepop",
+      "title": "C-Pop (Chinese Pop)",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/cpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/cpop-c.jpg"    },
+    {
+      "id": "crossoverjazz",
+      "title": "Crossover Jazz",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/crossoverjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/crossoverjazz-c.jpg"    },
+    {
+      "id": "funkyhouse",
+      "title": "Funky House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/funkyhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/funkyhouse-c.jpg"    },
+    {
+      "id": "medievalfolk",
+      "title": "Medieval Folk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/medievalfolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/medievalfolk-c.jpg"    },
+    {
+      "id": "symphonicdeathmetal",
+      "title": "Symphonic Death Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/symphodeath"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/symphodeathmet-c.jpg"    },
+    {
+      "id": "symphonicgothicmetal",
+      "title": "Symphonic Gothic Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/symphogoth"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/symphogothmet-c.jpg"    },
+    {
+      "id": "thrashblackmetal",
+      "title": "Thrash Black Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/thrashblack"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/thrashblack-c.jpg"    },
+    {
+      "id": "undergroundtechnotechhouse",
+      "title": "Underground Techno / Tech House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/undergroundtechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/undergroundtech-c.jpg"    },
+    {
+      "id": "bigroomhouse",
+      "title": "Big Room House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/bigroomhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/bigroomhouse-c.jpg"    },
+    {
+      "id": "crossoverthrash",
+      "title": "Crossover Thrash",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/crossoverthrash"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/crossoverthrash-c.jpg"    },
+    {
+      "id": "europeanfolk",
+      "title": "European Folk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/europeanfolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/eurofolk-c.jpg"    },
+    {
+      "id": "fado",
+      "title": "Fado",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/fado"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/fado-c.jpg"    },
+    {
+      "id": "forestpsytrance",
+      "title": "Forest Psytrance",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/forestpsytrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/forestpsytrance-c.jpg"    },
+    {
+      "id": "frenchhip-hoprap",
+      "title": "French Hip-Hop / Rap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/frenchrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/frenchrap-c.jpg"    },
+    {
+      "id": "germandeutschehip-hoprap",
+      "title": "German/Deutsche Hip-Hop/Rap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/germanrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/germanrap-c.jpg"    },
+    {
+      "id": "jungleraggajungleraggacore",
+      "title": "Jungle/Ragga Jungle/Raggacore",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/jungle"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/jungle-c.jpg"    },
+    {
+      "id": "mathcorechaotichardcore",
+      "title": "Mathcore / Chaotic Hardcore",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/mathcore"
+        }
+      ],
+       "genre": "Hardcore",
+      "image": "http://radcap.ru/stylegraf/mathcore-c.jpg"    },
+    {
+      "id": "modaljazz",
+      "title": "Modal Jazz",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/modaljazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/modal-c.jpg"    },
+    {
+      "id": "ukbritishhip-hoprap",
+      "title": "UK/British Hip-Hop/Rap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/ukhiphop"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/ukrap-c.jpg"    },
+    {
+      "id": "chillwavevaporwave",
+      "title": "Chillwave / Vaporwave",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/chillwave"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/chillwave-c.jpg"    },
+    {
+      "id": "dancediscofunkpunk",
+      "title": "Dance/Disco/Funk Punk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/dancepunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/dancepunk-c.jpg"    },
+    {
+      "id": "frenchpop",
+      "title": "French Pop",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/frenchpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/frenchpop-c.jpg"    },
+    {
+      "id": "impressionism",
+      "title": "Impressionism",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/impressionism"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/impressionism-c.jpg"    },
+    {
+      "id": "schlager",
+      "title": "Schlager",
+      "playlists": [
+        {
+          "url": "http://79.111.119.111:8000/schlager"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/schlager-c.jpg"    },
+    {
+      "id": "straight-aheadjazz",
+      "title": "Straight-Ahead Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/straightahead"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/straightahead-c.jpg"    },
+    {
+      "id": "sonatas",
+      "title": "Sonatas",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/sonata"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/sonata-c.jpg"    },
+    {
+      "id": "chantsgregorianchants",
+      "title": "Chants / Gregorian Chants",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/chants"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/chant-c.jpg"    },
+    {
+      "id": "turkishpoppoprock",
+      "title": "Turkish Pop / Pop Rock",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/turkishpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/turkishpop-c.jpg"    },
+    {
+      "id": "slavonicneofolk",
+      "title": "Slavonic Neofolk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/slavonicneofolk"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/slavonic-c.jpg"    },
+    {
+      "id": "nitzhonot",
+      "title": "Nitzhonot",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/nitzhonot"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/nitzhonot-c.jpg"    },
+    {
+      "id": "classicalavant-garde",
+      "title": "Classical Avant-Garde",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/classavant"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/classavant-c.jpg"    },
+    {
+      "id": "minimalismpostminimalism",
+      "title": "Minimalism / Postminimalism",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/minimalism"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/minimalism-c.jpg"    },
+    {
+      "id": "hardhouse",
+      "title": "Hard House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/hardhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/hardhouse-c.jpg"    },
+    {
+      "id": "90'smusiccollection",
+      "title": "90's Music Collection",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/90collection"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/90s-c.jpg"    },
+    {
+      "id": "jazztrumpet",
+      "title": "Jazz Trumpet",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/trumpetjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/trumpet-c.jpg"    },
+    {
+      "id": "experimentalavantrock",
+      "title": "Experimental / Avant Rock",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/avantrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/avantrock-c.jpg"    },
+    {
+      "id": "fieldrecordings",
+      "title": "Field Recordings",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/fieldrecording"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/fieldrecordings-c.jpg"    },
+    {
+      "id": "folkcelticgypsypunk",
+      "title": "Folk/Celtic/Gypsy Punk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/folkpunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/folkpunk-c.jpg"    },
+    {
+      "id": "lovesongs",
+      "title": "Love Songs",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/lovesongs"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/lovesongs-c.jpg"    },
+    {
+      "id": "speedheavy",
+      "title": "Speed Heavy",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/speedheavy"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/speedheavy-c.jpg"    },
+    {
+      "id": "acoustic&unplugged",
+      "title": "Acoustic & Unplugged",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/acoustic"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/acoustic-c.jpg"    },
+    {
+      "id": "atmosphericdoom",
+      "title": "Atmospheric Doom",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/atmosphericdoom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/atmosdoom-c.jpg"    },
+    {
+      "id": "experimentaltechno",
+      "title": "Experimental Techno",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/experimentaltechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/exptechno-c.jpg"    },
+    {
+      "id": "folkpop",
+      "title": "Folk Pop",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/folkpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/folkpop-c.jpg"    },
+    {
+      "id": "oceaniaaustralia",
+      "title": "Oceanian / Australian Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/oceania"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/oceania-c.jpg"    },
+    {
+      "id": "singer-songwriter",
+      "title": "Singer-Songwriter",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/singersongwriter"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/singer-c.jpg"    },
+    {
+      "id": "60'smusiccollection",
+      "title": "60's Music Collection",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/60collection"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/60s-c.jpg"    },
+    {
+      "id": "70'smusiccollection",
+      "title": "70's Music Collection",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/70collection"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/70s-c.jpg"    },
+    {
+      "id": "andeansouthamericanmusic",
+      "title": "Andean / South American Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/andean"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/andean-c.jpg"    },
+    {
+      "id": "electrotechno",
+      "title": "Electro Techno",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/electrotechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/electrotech-c.jpg"    },
+    {
+      "id": "funkrockmetal",
+      "title": "Funk Rock / Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/funkrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/funkmetal-c.jpg"    },
+    {
+      "id": "healingmusic(yoga,reiki,zen)",
+      "title": "Healing Music (Yoga, Reiki, Zen)",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/healing"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/healing-c.jpg"    },
+    {
+      "id": "idmambient",
+      "title": "IDM Ambient",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/idmambient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/idmambient-c.jpg"    },
+    {
+      "id": "illbient",
+      "title": "Illbient",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/illbient"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/illbient-c.jpg"    },
+    {
+      "id": "jazzfusionmetal",
+      "title": "Jazz / Fusion Metal",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/jazzmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/jazzmetal-c.jpg"    },
+    {
+      "id": "medievalmetalrock",
+      "title": "Medieval Metal / Rock",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/medievalmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/medievalmetal-c.jpg"    },
+    {
+      "id": "technotrancetechtrance",
+      "title": "Techno Trance / Techtrance",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/techtrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/techtrance-c.jpg"    },
+    {
+      "id": "electroswingswinghouse",
+      "title": "Electro Swing / Swing House",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/electroswing"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/electroswing-c.jpg"    },
+    {
+      "id": "nightfullonpsytrance",
+      "title": "Night Full On / Psytrance",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/nightpsytrance"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/nightfullon-c.jpg"    },
+    {
+      "id": "oldschoolhip-hop",
+      "title": "Old School Hip-Hop",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/oldschoolhiphop"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/oldschhiphop-c.jpg"    },
+    {
+      "id": "reggaetoncubatonsalsaton",
+      "title": "Reggaeton / Cubaton / Salsaton / Latino...",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/reggaeton"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/reggaeton-c.jpg"    },
+    {
+      "id": "cloudraptrillwave",
+      "title": "Cloud Rap / Trillwave",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/cloudrap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/cloudrap-c.jpg"    },
+    {
+      "id": "chicanorap",
+      "title": "Chicano Rap",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/chicanorap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/chicanorap-c.jpg"    },
+    {
+      "id": "maneleromanianpopfolk",
+      "title": "Manele / Romanian Pop Folk",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/manele"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/manele-c.jpg"    },
+    {
+      "id": "acidrock",
+      "title": "Acid Rock",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/acidrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/acidrock-c.jpg"    },
+    {
+      "id": "bulgarianpop-folkethnopopchalga",
+      "title": "Bulgarian Pop-Folk / Ethnopop / Chalga",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/chalga"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/chalga-c.jpg"    },
+    {
+      "id": "darksynthdarksynthwave",
+      "title": "Darksynth / Dark Synthwave",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8002/darksynth"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/darksynth-c.jpg"    },
+    {
+      "id": "gabberearlymainstreamhardcore",
+      "title": "Gabber / Early / Mainstream Hardcore",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/gabber"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/gabber-c.jpg"    },
+    {
+      "id": "traditionalpopclassicpop",
+      "title": "Traditional Pop / Classic Pop",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/tradpop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/traditionalpop-c.jpg"    },
+    {
+      "id": "vibraphoneinjazz",
+      "title": "Vibraphone In Jazz",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8002/vibraphone"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/vibraphonejazz-c.jpg"    },
+    {
+      "id": "zydecocajuncreolemusic",
+      "title": "Zydeco / Cajun / Creole Music",
+      "playlists": [
+        {
+          "url": "http://213.141.131.10:8000/zydeco"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/zydeco-c.jpg"    },
+    {
+      "id": "afrobeat",
+      "title": "Afrobeat / Afrobeats",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/afrobeat"
+        }
+      ],
+       "genre": "Ethnic / Folk / Spirit Music",
+      "image": "http://radcap.ru/stylegraf/afrobeat-c.jpg"    },
+    {
+      "id": "avant-gardeblackmetal",
+      "title": "Avant-Garde Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/avantblackmet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/avantgardeblack-c.jpg"    },
+    {
+      "id": "death'n'roll",
+      "title": "Death 'n' Roll",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/deathnroll"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/deathnroll-c.jpg"    },
+    {
+      "id": "gothicblackmetal",
+      "title": "Gothic Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/gothblackmet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/gothblackmet-c.jpg"    },
+    {
+      "id": "gothicdeathmetal",
+      "title": "Gothic Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.39.202:8000/gothdeathmet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/gothdeathmet-c.jpg"    },
+    {
+      "id": "2000'smusiccollection",
+      "title": "2000's Music Collection",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/00collection"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/00s-c.jpg"    },
+    {
+      "id": "celticmetal",
+      "title": "Celtic Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/celticmetal"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/celticmetal-c.jpg"    },
+    {
+      "id": "celticrock",
+      "title": "Celtic Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/celticrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/celticrock-c.jpg"    },
+    {
+      "id": "cyberpunk",
+      "title": "Cyberpunk",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/cyberpunk"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/cyberpunk-c.jpg"    },
+    {
+      "id": "jamband",
+      "title": "Jam Band",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/jamband"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/jamband-c.jpg"    },
+    {
+      "id": "jumpgenre",
+      "title": "Jumpgenre",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/jumpgenre"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/jumpstyle-c.jpg"    },
+    {
+      "id": "lutearchlutetheorbo",
+      "title": "Lute/Archlute/Theorbo",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/lute"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/lute-c.jpg"    },
+    {
+      "id": "makina",
+      "title": "Makina",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/makina"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/makina-c.jpg"    },
+    {
+      "id": "newbeat",
+      "title": "New Beat",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/newbeat"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/newbeat-c.jpg"    },
+    {
+      "id": "progressiveelectronic",
+      "title": "Progressive Electronic",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/progelectronic"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/progelectronic-c.jpg"    },
+    {
+      "id": "twilightpsytrance",
+      "title": "Twilight / Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/twilightpsy"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/twilightpsy-c.jpg"    },
+    {
+      "id": "cantopophk-pop",
+      "title": "Cantopop / HK-Pop",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/cantopop"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/cantopop-c.jpg"    },
+    {
+      "id": "dungeonsynth",
+      "title": "Dungeon Synth",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/dungeonsynth"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/dungeonsynth-c.jpg"    },
+    {
+      "id": "hi-techpsytrance",
+      "title": "Hi-Tech / Psytrance",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/hitechpsy"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/hitechpsy-c.jpg"    },
+    {
+      "id": "industrialtechno",
+      "title": "Industrial Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/industrialtechno"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/industrialtechno-c.jpg"    },
+    {
+      "id": "visualkei",
+      "title": "Visual Kei",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/visualkei"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/visualkei-c.jpg"    },
+    {
+      "id": "westcoastblues",
+      "title": "West Coast Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/westcoastblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/westcoastblues-c.jpg"    },
+    {
+      "id": "brazilianjazz",
+      "title": "Brazilian Jazz",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/brazilianjazz"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/brazilianjazz-c.jpg"    },
+    {
+      "id": "cantata",
+      "title": "Cantata",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/cantata"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/cantata-c.jpg"    },
+    {
+      "id": "freefunk",
+      "title": "Free Funk",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/freefunk"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/freefunk-c.jpg"    },
+    {
+      "id": "garagehouse",
+      "title": "Garage House",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/garagehouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/garagehouse-c.jpg"    },
+    {
+      "id": "melodicdoomdoomdeath",
+      "title": "Melodic Doom / Doom Death",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/melodicdoom"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/melodicdoom-c.jpg"    },
+    {
+      "id": "oratorio",
+      "title": "Oratorio",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/oratorio"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/oratorio-c.jpg"    },
+    {
+      "id": "ambienthouse",
+      "title": "Ambient House",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/ambienthouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ambienthouse-c.jpg"    },
+    {
+      "id": "folkblackmetal",
+      "title": "Folk Black Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/folkblackmet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/folkblackmet-c.jpg"    },
+    {
+      "id": "progressiveatmosphericbreaks",
+      "title": "Progressive / Atmospheric Breaks",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/progbreaks"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/progbreaks-c.jpg"    },
+    {
+      "id": "folkdeathmetal",
+      "title": "Folk Death Metal",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/folkdeathmet"
+        }
+      ],
+       "genre": "Metal",
+      "image": "http://radcap.ru/stylegraf/folkdeathmet-c.jpg"    },
+    {
+      "id": "melodichousetechno",
+      "title": "Melodic House / Techno",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/melodichouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/melodichouse-c.jpg"    },
+    {
+      "id": "rootsrock",
+      "title": "Roots Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/rootsrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rootsrock-c.jpg"    },
+    {
+      "id": "deathrock",
+      "title": "Deathrock",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/deathrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/deathrock-c.jpg"    },
+    {
+      "id": "garagepunk",
+      "title": "Garage Punk",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/garagepunk"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/garagepunk-c.jpg"    },
+    {
+      "id": "organichouse",
+      "title": "Organic House",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/organichouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/organichouse-c.jpg"    },
+    {
+      "id": "freestyle",
+      "title": "Freestyle",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/freestyle"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/freestyle-c.jpg"    },
+    {
+      "id": "pubrock",
+      "title": "Pub Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/pubrock"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/pubrock-c.jpg"    },
+    {
+      "id": "hip-hopsoul",
+      "title": "Hip-Hop Soul",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/hiphopsoul"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/hiphopsoul-c.jpg"    },
+    {
+      "id": "classicalflute",
+      "title": "Classical Flute",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/fluteclass"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/fluteclass-c.jpg"    },
+    {
+      "id": "latinhouse",
+      "title": "Latin House",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/latinhouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/latinhouse-c.jpg"    },
+    {
+      "id": "italodance",
+      "title": "Italodance",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/italodance"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/italodance-c.jpg"    },
+    {
+      "id": "rpi(rockprogressivoitaliano)",
+      "title": "RPI (Rock Progressivo Italiano)",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/rpi"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/rpi-c.jpg"    },
+    {
+      "id": "ghettobootyg-house",
+      "title": "Ghetto / Booty / G-House",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/ghouse"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/ghouse-c.png"    },
+    {
+      "id": "progrelated",
+      "title": "Prog Related",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/progrelated"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/progrelated-c.jpg"    },
+    {
+      "id": "powerelectronicsdeathindustrial",
+      "title": "Power Electronics / Death Industrial",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/powerelectronics"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/powerelectronics-c.jpg"    },
+    {
+      "id": "harshnoise",
+      "title": "Harsh Noise",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/harshnoise"
+        }
+      ],
+       "genre": "Electronic Music",
+      "image": "http://radcap.ru/stylegraf/harshnoise-c.jpg"    },
+    {
+      "id": "mpb(musicapopularbrasileira)",
+      "title": "MPB (Musica Popular Brasileira)",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/mpb"
+        }
+      ],
+       "genre": "Pop Music",
+      "image": "http://radcap.ru/stylegraf/mpb-c.jpg"    },
+    {
+      "id": "freeimprovisation",
+      "title": "Free Improvisation",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/freeimprovisation"
+        }
+      ],
+       "genre": "Jazz",
+      "image": "http://radcap.ru/stylegraf/freeimprovisation-c.jpg"    },
+    {
+      "id": "2010'smusiccollection",
+      "title": "2010's Music Collection",
+      "playlists": [
+        {
+          "url": "http://79.111.14.76:8000/2010collection"
+        }
+      ],
+       "genre": "Miscellaneous",
+      "image": "http://radcap.ru/stylegraf/2010s-c.jpg"    },
+    {
+      "id": "earlypre-warblues",
+      "title": "Early / Pre-War Blues",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/earlyblues"
+        }
+      ],
+       "genre": "Blues/ Soul / Funk / R&B",
+      "image": "http://radcap.ru/stylegraf/earlyblues-c.jpg"    },
+    {
+      "id": "proto-progearlyprogressiverock",
+      "title": "Proto-Prog / Early Progressive Rock",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/protoprog"
+        }
+      ],
+       "genre": "Rock Music",
+      "image": "http://radcap.ru/stylegraf/protoprog-c.jpg"    }
+  ]
+}

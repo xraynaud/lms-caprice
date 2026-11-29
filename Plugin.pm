@@ -107,10 +107,10 @@ sub _feedHandler {
 
         # Traite les données comme avant
         if ($prefs->get('groupByGenre')) {
-            _parseChannelsWithGroupByGenre($client, _sortChannels($json->{'channels'}), $menu);
+            _parseChannelsWithGroupByGenre($client, _sortChannels($json->{'radios'}), $menu);
         }
         else {
-            _parseChannels($client, _sortChannels($json->{'channels'}), $menu);
+            _parseChannels($client, _sortChannels($json->{'radios'}), $menu);
         }
 
         $callback->({
@@ -150,7 +150,7 @@ sub _parseChannelsWithGroupByGenre {
     # array. As this works by reference it can all be done in one loop.
 
     for my $channel (@$channels) {
-        for my $genre (split('\|', $channel->{'genre'})) {
+        for my $genre (_getGenreName($channel->{'style'})) {
             if (!exists($menu_items{$genre})) {
                 $menu_items{ $genre } = ();
                 push @$menu, {
@@ -186,8 +186,8 @@ sub _parseChannel {
 }
 
 my $USE_REMOTE_IMAGES = 0;
-my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf/';
-my $FALLBACK_ICON     = 'HTML/EN/plugins/Caprice/Caprice_svg.png'; # Ou 'plugins/Caprice/html/images/icon.png'
+my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
+my $FALLBACK_ICON     = 'plugins/Caprice/Caprice_svg.png'; # Ou 'plugins/Caprice/html/images/icon.png'
 
 sub _getImage {
     my ($channel) = @_;
@@ -231,9 +231,8 @@ sub _getGenreName {
 }
 
 sub _getStream {
-    my ($channel) = shift;
-    my $playlists = $channel->{'playlists'};
-    return $playlists->[0]->{'url'};
+    my ($channel) = @_;
+    return $channel->{'url'};
 }
 
 sub _sortChannels {
@@ -246,7 +245,7 @@ sub _sortChannels {
 
     if ($orderBy eq 'title') {
         # sort alphabetically but case-insensitive
-        @sorted_channels = sort { fc($a->{title}) cmp fc($b->{title}) } @$channels;
+        @sorted_channels = sort { fc($a->{name}) cmp fc($b->{name}) } @$channels;
     }
     else {
         # do not sort, use order as provided in channel feed
@@ -259,7 +258,7 @@ sub _sortChannels {
 sub _getFirstLineText {
     my ($channel, $isFirstLine) = @_;
 
-    return $channel->{'title'};
+    return $channel->{'name'};
 
 }
 

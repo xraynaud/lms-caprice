@@ -74,7 +74,7 @@ sub _feedHandler {
     my $pluginName = 'Caprice';
     my $pluginPath = Slim::Utils::PluginManager->allPlugins->{$pluginName}->{basedir};
 
-    my $filePath = File::Spec->catfile($pluginPath,"capricechannels.json");
+    my $filePath = File::Spec->catfile($pluginPath,"radios.json");
 
     my $menu = [];
     my $fetch;
@@ -173,15 +173,61 @@ sub _parseChannelsWithGroupByGenre {
 
 sub _parseChannel {
     my ($channel) = @_;
+    my $img = _getImage($channel);
 
     return {
-        name => _getFirstLineText($channel, 0),
-        genre => (join ', ', map ucfirst, split '\|', $channel->{'genre'}), # split genre and capitalise the first letter, so 'ambient|electronic' becomes 'Ambient, Electronic'
+        name  => _getFirstLineText($channel, 0),
+        genre => _getGenreName($channel->{'style'}),
         line1 => _getFirstLineText($channel, 1),
-        type => 'audio',
-        url => _getStream($channel),
-        image => $channel->{'image'}
+        type  => 'audio',
+        url   => _getStream($channel),
+        image => $img,
     };
+}
+
+my $USE_REMOTE_IMAGES = 0;
+my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf/';
+my $FALLBACK_ICON     = 'HTML/EN/plugins/Caprice/Caprice_svg.png'; # Ou 'plugins/Caprice/html/images/icon.png'
+
+sub _getImage {
+    my ($channel) = @_;
+
+    # Si le serveur d'images distant est accessible, on reconstruit l'URL depuis le champ "image"
+    if ($USE_REMOTE_IMAGES && $channel->{'image'}) {
+        my $img_name = $channel->{'image'};
+        
+        # Retire "cvr_" au début et les chiffres à la fin (ex: "cvr_accordeon1" -> "accordeon")
+        $img_name =~ s/^cvr_//;
+        $img_name =~ s/\d+$//;
+        
+        return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
+    }
+
+    # Repli vers l'icône par défaut si le serveur distant est hors ligne
+    return $FALLBACK_ICON;
+}
+
+my %GENRE_MAP = (
+    '0'  => 'Blues / Soul / Funk / R&B',
+    '1'  => 'Classical',
+    '2'  => 'Country Music',
+    '3'  => 'Electronic Music',
+    '4'  => 'Ethnic / Folk / Spirit Music',
+    '5'  => 'Jazz',
+    '6'  => 'Metal / Hardcore',
+    '7'  => 'Miscellaneous',
+    '8'  => 'Pop Music',
+    '9'  => 'Hip-hop / Rap Music',
+    '10' => 'Reggae / Ska',
+    '11' => 'Rock Music',
+    '12' => 'Russian Songs',
+);
+
+sub _getGenreName {
+    my ($style_id) = @_;
+    
+    return 'Miscellaneous' unless defined $style_id;
+    return $GENRE_MAP{$style_id} // "Other ($style_id)";
 }
 
 sub _getStream {

@@ -18,6 +18,7 @@ use Slim::Utils::Strings qw(string cstring);
 use Slim::Utils::Prefs;
 use Slim::Utils::Log;
 use Slim::Utils::PluginManager;
+use Slim::Networking::SimpleAsyncHTTP;
 
 my $log;
 
@@ -56,6 +57,7 @@ sub initPlugin {
         require Plugins::Caprice::Settings;
         Plugins::Caprice::Settings->new;
     }
+    _updateRadiosJson();
 }
 
 # Called when the plugin is stopped
@@ -70,7 +72,9 @@ sub playerMenu { undef }
 
 sub _feedHandler {
     my ($client, $callback, $args, $passDict) = @_;
-
+    
+    _updateRadiosJson();
+    
     my $pluginName = 'Caprice';
     my $pluginPath = Slim::Utils::PluginManager->allPlugins->{$pluginName}->{basedir};
 
@@ -119,6 +123,55 @@ sub _feedHandler {
     };
 
     $fetch->();
+}
+
+sub _updateRadiosJson {
+    my $force      = shift || 0;
+    my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/';
+    my $pluginPath = Slim::Utils::PluginManager->allPlugins->{'Caprice'}->{basedir};
+    my $filePath   = File::Spec->catfile($pluginPath, 'radios.json');
+
+    if (!$force && -e $filePath && (-M $filePath < 7)) {
+        $log->debug("radios.json a moins d'une semaine, mise à jour ignorée.");
+        return;
+    }
+
+    $log->info("Vérification des mises à jour de radios.json depuis $remote_url");
+
+    Slim::Networking::SimpleAsyncHTTP->new(
+        sub {
+            my $http    = shift;
+            my $content = $http->content;
+
+            # 1. Vérifie que le contenu téléchargé est bien du JSON valide avec la clé 'radios'
+            my $decoded;
+            eval {
+                $decoded = from_json($content);
+            };
+
+            if ($@ || ref($decoded) ne 'HASH' || !$decoded->{'radios'} || scalar(@{$decoded->{'radios'}}) == 0) {
+                $log->error("Échec de la mise à jour de radios.json : contenu invalide ou vide.");
+                return;
+            }
+
+            # 2. Écrit le nouveau fichier sur le disque
+            if (open(my $fh, '>:raw', $filePath)) {
+                print $fh $content;
+                close($fh);
+                $log->info("radios.json mis à jour avec succès (" . scalar(@{$decoded->{'radios'}}) . " stations).");
+            }
+            else {
+                $log->error("Impossible d'écrire dans $filePath : $!");
+            }
+        },
+        sub {
+            my ($http, $error) = @_;
+            $log->warn("Impossible de télécharger radios.json (le fichier local sera conservé) : $error");
+        },
+        {
+            timeout => 10,
+        }
+    )->get($remote_url);
 }
 
 sub _parseChannels {

@@ -1,38 +1,67 @@
 PLUGIN_CAPRICE
 	EN	Radio Caprice
+	FR	Radio Caprice
 
 PLUGIN_CAPRICE_DESC
 	EN	Play radio channels from Radio Caprice
+	FR	Écoutez les chaînes de radio de Radio Caprice
 
 PLUGIN_CAPRICE_MENU_LOCATION
 	EN	Menu location
+	FR	Emplacement du menu
 
 PLUGIN_CAPRICE_MENU_LOCATION_DESC
 	EN	Show the Radio Caprice menu in either the Radio menu, or the My Apps menu. Requires a restart to take effect.
+	FR	Afficher le menu Radio Caprice dans le menu Radio ou dans le menu Mes applications. Nécessite un redémarrage pour prendre effet.
 
 PLUGIN_CAPRICE_MENU_LOCATION_RADIO
 	EN	Radio
+	FR	Radio
 
 PLUGIN_CAPRICE_MENU_LOCATION_APPS
 	EN	My Apps
+	FR	Mes applications
 
 PLUGIN_CAPRICE_GROUP_BY_GENRE
 	EN	Group by genre first
+	FR	Regrouper d'abord par genre
 
 PLUGIN_CAPRICE_GROUP_BY_GENRE_DESC
 	EN	Group channels by genre in the first menu. This create submenus for each genre. Channels are sorted within the genre menu. If disabled, the genre menu is shown at the end of all channels.
+	FR	Regroupe les chaînes par genre dans le premier menu en créant des sous-menus. Les chaînes sont triées à l'intérieur de chaque genre. Si désactivé, le menu des genres apparaît à la fin de la liste des chaînes.
 
 PLUGIN_CAPRICE_BY_GENRE
 	EN	Genres
+	FR	Genres
 
 PLUGIN_CAPRICE_ORDER_BY
 	EN	Order channels
+	FR	Trier les chaînes
 
 PLUGIN_CAPRICE_ORDER_BY_DESC
-	EN	Choose how to order the channels. 
+	EN	Choose how to order the channels.
+	FR	Choisissez comment trier les chaînes.
 
 PLUGIN_CAPRICE_ORDER_BY_TITLE
 	EN	Title
+	FR	Titre
 
 PLUGIN_CAPRICE_ORDER_BY_NONE
 	EN	No sorting
+	FR	Aucun tri
+
+PLUGIN_CAPRICE_QUALITY
+	EN	Audio Quality
+	FR	Qualité audio
+
+PLUGIN_CAPRICE_QUALITY_DESC
+	EN	Choose between high quality (320kbps MP3/AAC) or standard bandwidth-saving quality (~48kbps AAC).
+	FR	Choisissez entre la haute qualité (320kbps MP3/AAC) ou la qualité standard économisant la bande passante (~48kbps AAC).
+
+PLUGIN_CAPRICE_QUALITY_HQ
+	EN	High Quality (320kbps)
+	FR	Haute qualité (320kbps)
+
+PLUGIN_CAPRICE_QUALITY_STD
+	EN	Standard (~48kbps AAC)
+	FR	Standard (~48kbps AAC)

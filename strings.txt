@@ -50,18 +50,18 @@ PLUGIN_CAPRICE_ORDER_BY_NONE
 	EN	No sorting
 	FR	Aucun tri
 
-PLUGIN_CAPRICE_QUALITY
-	EN	Audio Quality
-	FR	Qualité audio
+PLUGIN_CAPRICE_STREAM_TYPE
+	EN	Stream format
+	FR	Format du flux
 
-PLUGIN_CAPRICE_QUALITY_DESC
-	EN	Choose between high quality (320kbps MP3/AAC) or standard bandwidth-saving quality (~48kbps AAC).
-	FR	Choisissez entre la haute qualité (320kbps MP3/AAC) ou la qualité standard économisant la bande passante (~48kbps AAC).
+PLUGIN_CAPRICE_STREAM_TYPE_DESC
+	EN	Choose between Icecast (~48kbps AAC, low bandwidth) and Shoutcast (up to 320kbps MP3/AAC, high quality).
+	FR	Choisissez entre Icecast (~48kbps AAC, faible bande passante) et Shoutcast (jusqu'à 320kbps MP3/AAC, haute qualité).
 
-PLUGIN_CAPRICE_QUALITY_HQ
-	EN	High Quality (320kbps)
-	FR	Haute qualité (320kbps)
+PLUGIN_CAPRICE_STREAM_ICECAST
+	EN	Icecast (~48kbps AAC)
+	FR	Icecast (~48kbps AAC)
 
-PLUGIN_CAPRICE_QUALITY_STD
-	EN	Standard (~48kbps AAC)
-	FR	Standard (~48kbps AAC)
+PLUGIN_CAPRICE_STREAM_SHOUTCAST
+	EN	Shoutcast (320kbps)
+	FR	Shoutcast (320kbps)

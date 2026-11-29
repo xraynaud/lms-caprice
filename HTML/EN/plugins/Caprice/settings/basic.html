@@ -22,4 +22,13 @@
     </div>
     [% END %]
 
+    [% WRAPPER setting title="PLUGIN_CAPRICE_STREAM_TYPE" desc="PLUGIN_CAPRICE_STREAM_TYPE_DESC" %]
+    <div class="prefDesc">
+        <select name="pref_streamType" class="stdedit">
+                <option value="icecast"[% IF prefs.streamType == "icecast" %] selected[% END %]>[% 'PLUGIN_CAPRICE_STREAM_ICECAST' | getstring %]</option>
+                <option value="shoutcast"[% IF prefs.streamType == "shoutcast" %] selected[% END %]>[% 'PLUGIN_CAPRICE_STREAM_SHOUTCAST' | getstring %]</option>
+        </select>
+    </div>
+    [% END %]
+
 [% PROCESS settings/footer.html %]

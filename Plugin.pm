@@ -25,7 +25,12 @@ my $log;
 # Get the data related to this plugin and preset certain variables with 
 # default values in case they are not set
 my $prefs = preferences('plugin.caprice');
-$prefs->init({ menuLocation => 'radio', orderBy => 'title', groupByGenre => 1});
+$prefs->init({ 
+    menuLocation => 'radio', 
+    orderBy      => 'title', 
+    groupByGenre => 1,
+    streamType   => 'icecast'
+});
 
 # This is the entry point in the script
 BEGIN {
@@ -285,8 +290,15 @@ sub _getGenreName {
 
 sub _getStream {
     my ($channel) = @_;
-    return $channel->{'url'};
+
+    if ($prefs->get('streamType') eq 'shoutcast') {
+        return $channel->{'shoutcast'} || $channel->{'url'};
+    }
+    else {
+        return $channel->{'url'} || $channel->{'shoutcast'};
+    }
 }
+
 
 sub _sortChannels {
     my ($channels) = shift;

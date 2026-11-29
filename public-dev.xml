@@ -3,14 +3,14 @@
         <title lang="EN">Radio Caprice plugin repository</title>
     </details>
     <plugins>
-        <plugin name="Caprice" version="0.4" minTarget="7.9" maxTarget="*">
+        <plugin name="Caprice" version="0.4.1-dev" minTarget="7.9" maxTarget="*">
             <title lang="EN">Radio Caprice</title>
             <desc lang="EN">Play radio channels from Radio Caprice</desc>
             <category>radio</category>
             <icon>https://raw.githubusercontent.com/xraynaud/lms-caprice/main/HTML/EN/plugins/Caprice/radcaplogo.png</icon>
-            <url>https://raw.githubusercontent.com/xraynaud/lms-caprice/gh-pages/capriceradio-0.4.zip</url>
+            <url>https://raw.githubusercontent.com/xraynaud/lms-caprice/gh-pages/dev-builds/capriceradio-0.4.1-dev.zip</url>
             <link>https://github.com/xraynaud/lms-caprice</link>
-            <sha>1b970151adfbfbab0b81898318bfff8fc5c83fda</sha>
+            <sha>6a2e1702f3792f6bf6c761aaf912acbdd7dc91f9</sha>
             <creator>Xavier Raynaud, from SomaFM plugin by Daniel Vijge</creator></plugin>
     </plugins>
 </extensions>

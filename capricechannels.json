@@ -5009,6 +5009,26 @@
         }
       ],
        "genre": "Rock Music",
-      "image": "http://radcap.ru/stylegraf/protoprog-c.jpg"    }
+      "image": "http://radcap.ru/stylegraf/protoprog-c.jpg"    },
+      {
+      "id": "femalerap",
+      "title": "Female Hip-Hop/Rap",
+      "playlists": [
+        {
+          "url": "http://79.120.77.11:8000/femalerap"
+        }
+      ],
+       "genre": "Hip-hop / Rap Music",
+      "image": "http://radcap.ru/stylegraf/femalerap-c.jpg"    },
+      {
+      "id": "classconcertos",
+      "title": "Classical Concertos",
+      "playlists": [
+        {
+          "url": "http://79.120.12.130:8000/classconcertos"
+        }
+      ],
+       "genre": "Classical",
+      "image": "http://radcap.ru/stylegraf/classconcertos-c.jpg"    }
   ]
 }

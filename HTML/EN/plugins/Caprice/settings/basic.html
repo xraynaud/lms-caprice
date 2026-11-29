@@ -22,13 +22,4 @@
     </div>
     [% END %]
 
-    [% WRAPPER setting title="PLUGIN_CAPRICE_QUALITY" desc="PLUGIN_CAPRICE_QUALITY_DESC" %]
-    <div class="prefDesc">
-        <select name="pref_streamQuality" class="stdedit">
-                <option value="hq"[% IF prefs.streamQuality == "hq" %] selected[% END %]>[% 'PLUGIN_CAPRICE_QUALITY_HQ' | getstring %]</option>
-                <option value="std"[% IF prefs.streamQuality == "std" %] selected[% END %]>[% 'PLUGIN_CAPRICE_QUALITY_STD' | getstring %]</option>
-        </select>
-    </div>
-    [% END %]
-
 [% PROCESS settings/footer.html %]

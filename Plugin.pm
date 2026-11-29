@@ -93,7 +93,7 @@ sub playerMenu { undef }
 sub _feedHandler {
     my ($client, $callback, $args, $passDict) = @_;
 
-    my $url = 'https://githubusercontent.com';
+    my $url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/radios.json';
     my $menu = [];
 
     $log->debug("Téléchargement de $url");

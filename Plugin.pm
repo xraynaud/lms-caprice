@@ -22,11 +22,6 @@ use Slim::Networking::SimpleAsyncHTTP;
 
 my $log;
 
-# Variable globale indiquant si le serveur d'images distant est accessible
-my $USE_REMOTE_IMAGES = 0;
-my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf/';
-my $FALLBACK_ICON     = 'html/EN/plugins/Caprice/Caprice_svg.png'; # Icône radio standard de LMS
-
 # Table de correspondance des IDs "style" de radios.json vers des noms de genres
 my %GENRE_MAP = (
     '0'  => 'Blues',
@@ -41,9 +36,10 @@ my %GENRE_MAP = (
     '9'  => 'Rap / Hip-Hop',
     '10' => 'Reggae / Ska',
     '11' => 'Rock',
-    '12' => 'Russian music',
 );
 
+# Get the data related to this plugin and preset certain variables with 
+# default values in case they are not set
 my $prefs = preferences('plugin.caprice');
 $prefs->init({ 
     menuLocation  => 'radio', 
@@ -52,7 +48,9 @@ $prefs->init({
     streamQuality => 'hq'
 });
 
+# This is the entry point in the script
 BEGIN {
+    # Initialize the logging
     $log = Slim::Utils::Log->addLogCategory({
         'category'     => 'plugin.caprice',
         'defaultLevel' => 'ERROR',
@@ -60,9 +58,14 @@ BEGIN {
     });
 }
 
+# This is called when squeezebox server loads the plugin.
+# It is used to initialize variables and the like.
 sub initPlugin {
     my $class = shift;
 
+    # Initialize the plugin with the given values. The 'feed' is the first
+    # method called. The available menu entries will be shown in the new 
+    # menu entry 'caprice'.
     $class->SUPER::initPlugin(
         feed   => \&_feedHandler,
         tag    => 'caprice',
@@ -77,10 +80,12 @@ sub initPlugin {
     }
 }
 
+# Called when the plugin is stopped
 sub shutdownPlugin {
     my $class = shift;
 }
 
+# Returns the name to display on the squeezebox
 sub getDisplayName { 'PLUGIN_CAPRICE' }
 
 sub playerMenu { undef }
@@ -88,7 +93,8 @@ sub playerMenu { undef }
 sub _feedHandler {
     my ($client, $callback, $args, $passDict) = @_;
 
-    my $url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/radios.json';
+    my $url = 'https://githubusercontent.com';
+    my $menu = [];
 
     $log->debug("Téléchargement de $url");
 
@@ -110,19 +116,15 @@ sub _feedHandler {
 
             my $channels = $json->{'radios'};
 
-            # Vérifie si le serveur d'images répond avant de construire le menu
-            _checkImageServer(sub {
-                my $menu = [];
-                if ($prefs->get('groupByGenre')) {
-                    _parseChannelsWithGroupByGenre($client, _sortChannels($channels), $menu);
-                }
-                else {
-                    _parseChannels($client, _sortChannels($channels), $menu);
-                }
+            if ($prefs->get('groupByGenre')) {
+                _parseChannelsWithGroupByGenre($client, _sortChannels($channels), $menu);
+            }
+            else {
+                _parseChannels($client, _sortChannels($channels), $menu);
+            }
 
-                $callback->({
-                    items => $menu
-                });
+            $callback->({
+                items => $menu
             });
         },
         sub {
@@ -134,34 +136,6 @@ sub _feedHandler {
             cache => 1,
         }
     )->get($url);
-}
-
-sub _checkImageServer {
-    my ($done_cb) = @_;
-    my $test_url = "$IMAGE_BASE_URL/acidjazz-c.jpg";
-
-    Slim::Networking::SimpleAsyncHTTP->new(
-        sub {
-            my $http = shift;
-            my $content_type = $http->headers->content_type || '';
-            # Vérifie que la réponse est bien une image (et non la page d'erreur HTML de Beget)
-            if ($http->code == 200 && $content_type =~ m{^image/}) {
-                $USE_REMOTE_IMAGES = 1;
-            }
-            else {
-                $USE_REMOTE_IMAGES = 0;
-            }
-            $done_cb->();
-        },
-        sub {
-            $USE_REMOTE_IMAGES = 0;
-            $done_cb->();
-        },
-        {
-            timeout => 3,
-            cache   => 1,
-        }
-    )->head($test_url);
 }
 
 sub _parseChannels {
@@ -188,6 +162,12 @@ sub _parseChannelsWithGroupByGenre {
 
     my %menu_items;
 
+    # Create submenus for each genre.
+    # First check if the genre menu doesn't exist yet. If it doesn't,
+    # create the menu item and let `items` reference to a (yet) empty
+    # array. Then for each genre, parse the channel and add it to the
+    # array. As this works by reference it can all be done in one loop.
+
     for my $channel (@$channels) {
         my $genre_name = _getGenreName($channel->{'style'});
         
@@ -201,16 +181,17 @@ sub _parseChannelsWithGroupByGenre {
         push @{ $menu_items{$genre_name} }, _parseChannel($channel);
     }
 
+    # Sort items within the submenus
     foreach ( @$menu ) {
         $_->{'items'} = _sortChannels($_->{'items'}); 
     }
 
+    # Sort the genres themselves alphabetically
     @$menu = sort { $a->{name} cmp $b->{name} } @$menu;
 }
 
 sub _parseChannel {
     my ($channel) = @_;
-    my $img = _getImage($channel);
 
     return {
         name  => _getFirstLineText($channel, 0),
@@ -218,8 +199,7 @@ sub _parseChannel {
         line1 => _getFirstLineText($channel, 1),
         type  => 'audio',
         url   => _getStream($channel),
-        image => $img,
-        icon  => $img
+        image => _getImage($channel)
     };
 }
 
@@ -242,12 +222,13 @@ sub _getStream {
 sub _getImage {
     my ($channel) = @_;
     
-    if ($USE_REMOTE_IMAGES && $channel->{'url'} && $channel->{'url'} =~ m{/([^/]+)$}) {
+    # Extrait le nom de la station à la fin de l'URL Icecast (ex: .../abstracthiphop -> abstracthiphop)
+    if ($channel->{'url'} && $channel->{'url'} =~ m{/([^/]+)$}) {
         my $slug = $1;
-        return "$IMAGE_BASE_URL/stylegraf/${slug}-c.jpg";
+        return "http://radcap.ru{slug}-c.jpg";
     }
 
-    return $FALLBACK_ICON;
+    return 'plugins/Caprice/html/images/icon.png';
 }
 
 sub _sortChannels {
@@ -257,9 +238,11 @@ sub _sortChannels {
     my $orderBy = $prefs->get('orderBy');
 
     if ($orderBy eq 'title') {
+        # sort alphabetically but case-insensitive
         @sorted_channels = sort { fc($a->{name}) cmp fc($b->{name}) } @$channels;
     }
     else {
+        # do not sort, use order as provided in channel feed
         @sorted_channels = @$channels;
     }
 
@@ -271,4 +254,5 @@ sub _getFirstLineText {
     return $channel->{'name'};
 }
 
+# Always end with a 1 to make Perl happy
 1;

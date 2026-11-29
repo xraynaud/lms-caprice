@@ -36,6 +36,7 @@ my %GENRE_MAP = (
     '9'  => 'Rap / Hip-Hop',
     '10' => 'Reggae / Ska',
     '11' => 'Rock',
+    '12' => 'Russian music',
 );
 
 # Get the data related to this plugin and preset certain variables with 
@@ -225,7 +226,7 @@ sub _getImage {
     # Extrait le nom de la station à la fin de l'URL Icecast (ex: .../abstracthiphop -> abstracthiphop)
     if ($channel->{'url'} && $channel->{'url'} =~ m{/([^/]+)$}) {
         my $slug = $1;
-        return "http://radcap.ru{slug}-c.jpg";
+        return "http://radcap.ru/stylegraf/{slug}-c.jpg";
     }
 
     return 'plugins/Caprice/html/images/icon.png';

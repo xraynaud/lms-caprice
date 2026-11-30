@@ -267,7 +267,7 @@ sub _checkRemoteImageServer {
     $LAST_IMAGE_CHECK = time();
 
     # On teste une image connue pour vérifier si le serveur répond
-    my $test_url = "$IMAGE_BASE_URL/jazz-c.jpg";
+    my $test_url = "$IMAGE_BASE_URL/accordeon-c.jpg";
 
     Slim::Networking::SimpleAsyncHTTP->new(
         sub {

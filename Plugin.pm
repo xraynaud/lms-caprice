@@ -131,8 +131,9 @@ sub _feedHandler {
             $callback->([{ name => "Erreur réseau : $err", type => 'text' }]);
             return;
         }
-        
-        $readAndBuildMenu->();
+        _checkRemoteImageServer(sub {
+            $readAndBuildMenu->();
+        });
     });
 }
 

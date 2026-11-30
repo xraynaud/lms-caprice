@@ -140,8 +140,8 @@ sub _updateRadiosJson {
     my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/';
     my $filePath   = _getJsonFilePath();
 
-    # Si le fichier existe déjà, qu'on ne force pas, et qu'il a moins de 24h (-M < 1 jour), on ne fait rien
-    if (!$force && -e $filePath && (-M $filePath < 1)) {
+    # If the file exist already, if force = false, or if the file is less than one week, we do nothing. 
+    if (!$force && -e $filePath && (-M $filePath < 7)) {
         $done_cb->(1) if $done_cb;
         return;
     }

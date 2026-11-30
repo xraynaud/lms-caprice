@@ -78,17 +78,12 @@ sub playerMenu { undef }
 sub _feedHandler {
     my ($client, $callback, $args, $passDict) = @_;
     
-    _updateRadiosJson();
-    
-    my $pluginName = 'Caprice';
-    my $pluginPath = Slim::Utils::PluginManager->allPlugins->{$pluginName}->{basedir};
-
-    my $filePath = File::Spec->catfile($pluginPath,"radios.json");
-
+    # On récupère le bon chemin (dans le dossier cache)
+    my $filePath = _getJsonFilePath();
     my $menu = [];
-    my $fetch;
 
-    $fetch = sub {
+    # Fonction de lecture et d'affichage du menu
+    my $readAndBuildMenu = sub {
         $log->debug("Lecture du fichier $filePath");
 
         # Read JSON
@@ -127,7 +122,18 @@ sub _feedHandler {
         });
     };
 
-    $fetch->();
+    # On lance la mise à jour et on attend qu'elle se termine avant de lire le fichier
+    _updateRadiosJson(0, sub {
+        my ($success, $err) = @_;
+        
+        # Si le téléchargement échoue mais qu'un ancien fichier existe en cache, on le lit quand même
+        if (!$success && !-e $filePath) {
+            $callback->([{ name => "Erreur réseau : $err", type => 'text' }]);
+            return;
+        }
+        
+        $readAndBuildMenu->();
+    });
 }
 
 sub _getJsonFilePath {

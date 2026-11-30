@@ -54,6 +54,7 @@ sub initPlugin {
         feed   => \&_feedHandler,
         tag    => 'caprice',
         menu   => 'radios',
+        icon   => 'plugins/Caprice/Caprice.svg', # <-- Force l'icône dans le menu
         is_app => $class->can('nonSNApps') && ($prefs->get('menuLocation') eq 'apps') ? 1 : undef,
         weight => 10,
     );

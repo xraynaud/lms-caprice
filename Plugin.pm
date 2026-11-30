@@ -252,6 +252,7 @@ sub _parseChannel {
         url   => _getStream($channel),
         image => $img,
         icon  => $img,
+        cover => $img,
     };
 }
 

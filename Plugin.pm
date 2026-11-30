@@ -253,15 +253,50 @@ sub _parseChannel {
     };
 }
 
-my $USE_REMOTE_IMAGES = 0;
+my $USE_REMOTE_IMAGES = 1; # 1 pour autoriser la vérification, 0 pour forcer le fallback
+my $REMOTE_SERVER_OK  = 0; # État dynamique du serveur (0 = hors ligne par défaut)
+my $LAST_IMAGE_CHECK  = 0; # Timestamp de la dernière vérification
 my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
-my $FALLBACK_ICON     = 'plugins/Caprice/Caprice_svg.png'; # Ou 'plugins/Caprice/html/images/icon.png'
+my $FALLBACK_ICON     = 'plugins/Caprice/Caprice_svg.png';
+
+sub _checkRemoteImageServer {
+    return unless $USE_REMOTE_IMAGES;
+
+    # Ne pas vérifier plus d'une fois toutes les 30 minutes (1800 secondes)
+    return if (time() - $LAST_IMAGE_CHECK) < 1800;
+    $LAST_IMAGE_CHECK = time();
+
+    # On teste une image connue pour vérifier si le serveur répond
+    my $test_url = "$IMAGE_BASE_URL/jazz-c.jpg";
+
+    Slim::Networking::SimpleAsyncHTTP->new(
+        sub {
+            my $http = shift;
+            if ($http->code == 200) {
+                $log->debug("Serveur d'images radcap.ru accessible.");
+                $REMOTE_SERVER_OK = 1;
+            }
+            else {
+                $log->warn("Serveur d'images radcap.ru a répondu avec le code : " . $http->code);
+                $REMOTE_SERVER_OK = 0;
+            }
+        },
+        sub {
+            my ($http, $error) = @_;
+            $log->warn("Serveur d'images radcap.ru inaccessible : $error");
+            $REMOTE_SERVER_OK = 0;
+        },
+        {
+            timeout => 5, # Timeout court pour ne pas attendre inutilement
+        }
+    )->head($test_url); # HEAD télécharge uniquement les en-têtes (ultra léger)
+}
 
 sub _getImage {
     my ($channel) = @_;
 
-    # Si le serveur d'images distant est accessible, on reconstruit l'URL depuis le champ "image"
-    if ($USE_REMOTE_IMAGES && $channel->{'image'}) {
+    # Si le serveur distant est activé ET confirmé en ligne
+    if ($USE_REMOTE_IMAGES && $REMOTE_SERVER_OK && $channel->{'image'}) {
         my $img_name = $channel->{'image'};
         
         # Retire "cvr_" au début et les chiffres à la fin (ex: "cvr_accordeon1" -> "accordeon")

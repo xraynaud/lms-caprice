@@ -54,7 +54,6 @@ sub initPlugin {
         feed   => \&_feedHandler,
         tag    => 'caprice',
         menu   => 'radios',
-        icon   => 'plugins/Caprice/Caprice.svg', # <-- Force l'icône dans le menu
         is_app => $class->can('nonSNApps') && ($prefs->get('menuLocation') eq 'apps') ? 1 : undef,
         weight => 10,
     );
@@ -260,7 +259,7 @@ my $USE_REMOTE_IMAGES = 1; # 1 pour autoriser la vérification, 0 pour forcer le
 my $REMOTE_SERVER_OK  = 0; # État dynamique du serveur (0 = hors ligne par défaut)
 my $LAST_IMAGE_CHECK  = 0; # Timestamp de la dernière vérification
 my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
-my $FALLBACK_ICON     = 'plugins/Caprice/Caprice_svg.png';
+my $FALLBACK_ICON     = 'plugins/Caprice/html/images/Caprice_svg.png';
 
 sub _checkRemoteImageServer {
     my ($done_cb) = @_;

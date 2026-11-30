@@ -261,13 +261,15 @@ my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
 my $FALLBACK_ICON     = 'plugins/Caprice/Caprice.svg';
 
 sub _checkRemoteImageServer {
-    return unless $USE_REMOTE_IMAGES;
+    my ($done_cb) = @_;
 
-    # Ne pas vérifier plus d'une fois toutes les 30 minutes (1800 secondes)
-    return if (time() - $LAST_IMAGE_CHECK) < 1800;
+    if (!$USE_REMOTE_IMAGES || (time() - $LAST_IMAGE_CHECK) < 1800) {
+        $REMOTE_SERVER_OK = 0 unless $USE_REMOTE_IMAGES;
+        $done_cb->() if $done_cb;
+        return;
+    }
+
     $LAST_IMAGE_CHECK = time();
-
-    # On teste une image connue pour vérifier si le serveur répond
     my $test_url = "$IMAGE_BASE_URL/accordeon-c.jpg";
 
     Slim::Networking::SimpleAsyncHTTP->new(
@@ -281,16 +283,18 @@ sub _checkRemoteImageServer {
                 $log->warn("Serveur d'images radcap.ru a répondu avec le code : " . $http->code);
                 $REMOTE_SERVER_OK = 0;
             }
+            $done_cb->() if $done_cb;
         },
         sub {
             my ($http, $error) = @_;
             $log->warn("Serveur d'images radcap.ru inaccessible : $error");
             $REMOTE_SERVER_OK = 0;
+            $done_cb->() if $done_cb;
         },
         {
-            timeout => 5, # Timeout court pour ne pas attendre inutilement
+            timeout => 5,
         }
-    )->head($test_url); # HEAD télécharge uniquement les en-têtes (ultra léger)
+    )->head($test_url);
 }
 
 sub _getImage {

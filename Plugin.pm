@@ -251,6 +251,7 @@ sub _parseChannel {
         type  => 'audio',
         url   => _getStream($channel),
         image => $img,
+        icon  => $img,
     };
 }
 
@@ -258,7 +259,7 @@ my $USE_REMOTE_IMAGES = 1; # 1 pour autoriser la vérification, 0 pour forcer le
 my $REMOTE_SERVER_OK  = 0; # État dynamique du serveur (0 = hors ligne par défaut)
 my $LAST_IMAGE_CHECK  = 0; # Timestamp de la dernière vérification
 my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
-my $FALLBACK_ICON     = 'plugins/Caprice/Caprice.svg';
+my $FALLBACK_ICON     = 'plugins/Caprice/Caprice.png';
 
 sub _checkRemoteImageServer {
     my ($done_cb) = @_;

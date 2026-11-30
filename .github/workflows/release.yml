@@ -3,7 +3,7 @@ name: Release
 on:
   push:
     branches:
-      - new-json-file
+      - main
     tags:
       - '**'
 

@@ -132,12 +132,12 @@ sub _feedHandler {
 
 sub _getJsonFilePath {
     my $cacheDir = preferences('server')->get('cachedir');
-    return File::Spec->catfile($cacheDir, 'caprice_radios.json');
+    return File::Spec->catfile($cacheDir, 'radios.json');
 }
 
 sub _updateRadiosJson {
     my ($force, $done_cb) = @_;
-    my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/';
+    my $remote_url = 'https://raw.githubusercontent.com/drocheam/caprice/refs/heads/main/radios.json';
     my $filePath   = _getJsonFilePath();
 
     # If the file exist already, if force = false, or if the file is less than one week, we do nothing. 

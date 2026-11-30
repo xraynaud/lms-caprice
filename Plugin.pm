@@ -277,18 +277,18 @@ sub _checkRemoteImageServer {
         sub {
             my $http = shift;
             if ($http->code == 200) {
-                $log->debug("Serveur d'images radcap.ru accessible.");
+                $log->debug("radcap.ru unavailable.");
                 $REMOTE_SERVER_OK = 1;
             }
             else {
-                $log->warn("Serveur d'images radcap.ru a répondu avec le code : " . $http->code);
+                $log->warn("radcap.ru returned code: " . $http->code);
                 $REMOTE_SERVER_OK = 0;
             }
             $done_cb->() if $done_cb;
         },
         sub {
             my ($http, $error) = @_;
-            $log->warn("Serveur d'images radcap.ru inaccessible : $error");
+            $log->warn("radcap.ru unavailable : $error");
             $REMOTE_SERVER_OK = 0;
             $done_cb->() if $done_cb;
         },
@@ -311,7 +311,7 @@ sub _getImage {
         
         return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
     }
-
+    $log->warn("radcap.ru unavailable, using fallback icon $FALLBACK_ICON");
     # Repli vers l'icône par défaut si le serveur distant est hors ligne
     return $FALLBACK_ICON;
 }

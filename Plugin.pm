@@ -314,7 +314,7 @@ sub _getImage {
         return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
     }
     # Repli vers l'icône par défaut si le serveur distant est hors ligne
-    return $FALLBACK_ICON . . $channel->{'id'};
+    return "$FALLBACK_ICON" . $channel->{'id'};
 }
 
 my %GENRE_MAP = (

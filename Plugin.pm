@@ -261,7 +261,7 @@ my $USE_REMOTE_IMAGES = 1; # 1 pour autoriser la vérification, 0 pour forcer le
 my $REMOTE_SERVER_OK  = 0; # État dynamique du serveur (0 = hors ligne par défaut)
 my $LAST_IMAGE_CHECK  = 0; # Timestamp de la dernière vérification
 my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
-my $FALLBACK_ICON     = '/html/images/radio.png';#'/plugins/Caprice/html/images/fallback.png';
+my $FALLBACK_ICON     = 'https://raw.githubusercontent.com/xraynaud/lms-caprice/main/HTML/EN/plugins/Caprice/html/images/fallback.png';#'/plugins/Caprice/html/images/fallback.png';
 
 sub _checkRemoteImageServer {
     my ($done_cb) = @_;
@@ -314,7 +314,7 @@ sub _getImage {
         return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
     }
     # Repli vers l'icône par défaut si le serveur distant est hors ligne
-    return Slim::Utils::Network::serverURL() . $FALLBACK_ICON;
+    return $FALLBACK_ICON;
 }
 
 my %GENRE_MAP = (

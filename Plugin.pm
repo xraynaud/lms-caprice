@@ -19,6 +19,7 @@ use Slim::Utils::Prefs;
 use Slim::Utils::Log;
 use Slim::Utils::PluginManager;
 use Slim::Networking::SimpleAsyncHTTP;
+use Slim::Utils::Network;
 
 my $log;
 
@@ -244,6 +245,8 @@ sub _parseChannel {
     my ($channel) = @_;
     my $img = _getImage($channel);
 
+    $log->warn("Using $img as vignette for channel " . $channel->{'name'});
+
     return {
         name  => _getFirstLineText($channel, 0),
         genre => _getGenreName($channel->{'style'}),
@@ -310,9 +313,8 @@ sub _getImage {
         
         return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
     }
-    $log->warn("radcap.ru unavailable, using fallback icon $FALLBACK_ICON");
     # Repli vers l'icône par défaut si le serveur distant est hors ligne
-    return $FALLBACK_ICON;
+    return Slim::Utils::Network::serverURL() . $FALLBACK_ICON;
 }
 
 my %GENRE_MAP = (

@@ -10,7 +10,7 @@
             <icon>https://raw.githubusercontent.com/xraynaud/lms-caprice/main/HTML/EN/plugins/Caprice/radcaplogo.png</icon>
             <url>https://raw.githubusercontent.com/xraynaud/lms-caprice/gh-pages/capriceradio-0.4.zip</url>
             <link>https://github.com/xraynaud/lms-caprice</link>
-            <sha>2a38d311cea61441fa27d99f174855896a770b75</sha>
+            <sha>eb4ce300bd4092ce37c1edb85e1a651174798cbc</sha>
             <creator>Xavier Raynaud, from SomaFM plugin by Daniel Vijge</creator></plugin>
     </plugins>
 </extensions>

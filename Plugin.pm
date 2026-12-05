@@ -259,27 +259,26 @@ sub _parseChannel {
 
 my $USE_REMOTE_IMAGES = 1; # 1 pour autoriser la vérification, 0 pour forcer le fallback
 my $REMOTE_SERVER_OK  = 0; # État dynamique du serveur (0 = hors ligne par défaut)
-my $LAST_IMAGE_CHECK  = 0; # Timestamp de la dernière vérification
 my $IMAGE_BASE_URL    = 'http://radcap.ru/stylegraf';
 my $FALLBACK_ICON     = '/plugins/Caprice/html/images/fallback_w.png';
+
 
 sub _checkRemoteImageServer {
     my ($done_cb) = @_;
 
-    if (!$USE_REMOTE_IMAGES || (time() - $LAST_IMAGE_CHECK) < 1800) {
+    if (!$USE_REMOTE_IMAGES ) {
         $REMOTE_SERVER_OK = 0 unless $USE_REMOTE_IMAGES;
         $done_cb->() if $done_cb;
         return;
     }
-
-    $LAST_IMAGE_CHECK = time();
     my $test_url = "$IMAGE_BASE_URL/accordeon-c.jpg";
 
     Slim::Networking::SimpleAsyncHTTP->new(
         sub {
             my $http = shift;
+            $log->warn("radcap.ru returned code: " . $http->code);
             if ($http->code == 200) {
-                $log->debug("radcap.ru unavailable.");
+                $log->debug("radcap.ru available.");
                 $REMOTE_SERVER_OK = 1;
             }
             else {
@@ -305,13 +304,11 @@ sub _getImage {
 
     # Si le serveur distant est activé ET confirmé en ligne
     if ($USE_REMOTE_IMAGES && $REMOTE_SERVER_OK && $channel->{'image'}) {
-        my $img_name = $channel->{'image'};
-        
-        # Retire "cvr_" au début et les chiffres à la fin (ex: "cvr_accordeon1" -> "accordeon")
+        my $img_name;
+        $img_name = $channel->{'image'};
         $img_name =~ s/^cvr_//;
-        $img_name =~ s/\d+$//;
-        
-        return "$IMAGE_BASE_URL/${img_name}-c.jpg" if $img_name;
+        $img_name = "${img_name}.jpg";
+        return "$IMAGE_BASE_URL/${img_name}";
     }
     # Repli vers l'icône par défaut si le serveur distant est hors ligne
     return "$FALLBACK_ICON?id=" . $channel->{'id'};
